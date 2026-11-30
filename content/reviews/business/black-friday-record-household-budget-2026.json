@@ -1,0 +1,70 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-11-30T03:30:00Z",
+    "summary": "AI-assisted documentary check of Adobe's accessible 2026 table and plain-HTML report, Reuters' November 28 report and CNBC's November 27 budget-context reporting. Checked the $13.1 billion Black Friday actual, 11.1% annual growth, online-only scope, actual-versus-forecast chronology and attributed shopping categories. Household-finance conclusions are explicitly analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check or original reporting. Evidence cutoff: November 30, 2026, 03:30 UTC. Adobe's vendor analytics were not independently reproduced; Reuters reports the same underlying dataset. CNBC independently supplies interview context, not the final sales measurement. No household-level income, savings, price-adjusted matched basket, distribution, repayment or causal evidence was obtained. Adobe's report mixes forecast and actual sections; only specified actuals are used. Cyber Monday spending and BNPL amounts remain forecasts. Adobe chart rendering and an exact report update timestamp were not verified. Licensed Pexels stock still life is illustrative, not event documentation; direct photo-record HTML was blocked and no photographer identity is asserted.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#black-friday-record-household-budget-2026",
+    "sources": [
+      "https://business.adobe.com/resources/holiday-shopping-report/2026/table/spending-on-key-dates",
+      "https://business.adobe.com/resources/holiday-shopping-report.plain.html",
+      "https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+      "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "cd4661475722065bb75b41517f27b806a62937fc9313c48d160c54a2483b1e6f",
+    "claim_ledger": [
+      {
+        "claim": "Adobe lists $13.1 billion Black Friday and $7.1 billion Thanksgiving spending.",
+        "supporting_excerpt": "Thanksgiving / 7.1; Black Friday / 13.1 (Spend in Billions)",
+        "source_url": "https://business.adobe.com/resources/holiday-shopping-report/2026/table/spending-on-key-dates",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Black Friday actual grew 11.1% annually; $15.1 billion Cyber Monday is projected.",
+        "supporting_excerpt": "spending climbed to **$13.1 billion** (+11.1% YoY) on Black Friday and is expected to reach **$15.1 billion** (+6.2% YoY) on Cyber Monday.",
+        "source_url": "https://business.adobe.com/resources/holiday-shopping-report.plain.html",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Adobe describes analysis of trillions of retail-site visits.",
+        "supporting_excerpt": "The 2026 Adobe Digital Insights Holiday report analyzed trillions of visits to retail sites",
+        "source_url": "https://business.adobe.com/resources/holiday-shopping-report.plain.html",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Reuters reported the November 27 result on November 28, above the initial $12.9 billion forecast.",
+        "supporting_excerpt": "Nov 28 (Reuters) - Shoppers spent a total of $13.1 billion online on Black Friday, surpassing last year's spending by 11.1% ... The figures edged past Adobe's initial forecast of spending of around $12.9 billion",
+        "source_url": "https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Standout gaming/electronics purchases accompanied essentials shopping.",
+        "supporting_excerpt": "On Black Friday, gaming and electronics were standout categories, but consumers also took advantage of deals to stock up on essentials such as household cleaning products, pet care products and personal hygiene items, the Adobe report said.",
+        "source_url": "https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The $1.09 billion Cyber Monday BNPL amount is a forecast, not actual borrowing or distress evidence.",
+        "supporting_excerpt": "expected to contribute $1.09 billion in online spending on Cyber Monday ... according to an initial forecast for Cyber Monday from Adobe Analytics.",
+        "source_url": "https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "CNBC separately interviewed Deloitte on protected holiday purchases and concentrated promotional spending.",
+        "supporting_excerpt": "Brian McCarthy, retail strategy lead at Deloitte, told CNBC in an interview ... He added that even as shoppers pulled back on spending over the past few months and delayed big purchases, that spend is now being more heavily concentrated into promotional windows like the holiday season.",
+        "source_url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Online sales growth alone does not establish real consumption, retail profit, household prosperity or distress.",
+        "supporting_excerpt": "Shoppers spent a total of $13.1 billion online on Black Friday, surpassing last year's spending by 11.1%",
+        "source_url": "https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}

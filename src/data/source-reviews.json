@@ -512,5 +512,23 @@
       "https://www.nyc.gov/site/cecm/cultural-events/community-notices.page"
     ],
     "action": "Published sourced analysis distinguishing the announced future parade, regional airing schedule and prior-year replay; no operational certification or human review asserted."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-11-30T03:30:00Z",
+    "summary": "AI-assisted documentary check of Adobe's accessible 2026 table and plain-HTML report, Reuters' November 28 report and CNBC's November 27 budget-context reporting. Checked the $13.1 billion Black Friday actual, 11.1% annual growth, online-only scope, actual-versus-forecast chronology and attributed shopping categories. Household-finance conclusions are explicitly analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check or original reporting. Evidence cutoff: November 30, 2026, 03:30 UTC. Adobe's vendor analytics were not independently reproduced; Reuters reports the same underlying dataset. CNBC independently supplies interview context, not the final sales measurement. No household-level income, savings, price-adjusted matched basket, distribution, repayment or causal evidence was obtained. Adobe's report mixes forecast and actual sections; only specified actuals are used. Cyber Monday spending and BNPL amounts remain forecasts. Adobe chart rendering and an exact report update timestamp were not verified. Licensed Pexels stock still life is illustrative, not event documentation; direct photo-record HTML was blocked and no photographer identity is asserted.",
+    "sources": [
+      "https://business.adobe.com/resources/holiday-shopping-report/2026/table/spending-on-key-dates",
+      "https://business.adobe.com/resources/holiday-shopping-report.plain.html",
+      "https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
+      "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+    ],
+    "slug": "black-friday-record-household-budget-2026",
+    "path": "/business/black-friday-record-household-budget-2026",
+    "title": "Black Friday Set a Record. What Did It Really Measure?",
+    "completed_full_factcheck": false,
+    "action": "Prepared sourced analysis with an organizational desk byline; separates observed online spending from forecasts and household-finance inference. Licensed illustrative stock image credited; no human review or independent replication claimed."
   }
 ]

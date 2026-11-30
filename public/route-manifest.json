@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/us/macys-parade-saturday-safety-2026": {
+  "/business/black-friday-record-household-budget-2026": {
     "type": "article",
-    "title": "Macy's Parade Moved. The Safety Test Did Not.",
-    "description": "A storm moved the 100th Thanksgiving parade to Saturday. The revised schedule is straightforward; the public-safety responsibility does not end with a new date.",
-    "url": "https://thenorthstarledger.com/us/macys-parade-saturday-safety-2026",
+    "title": "Black Friday Set a Record. What Did It Really Measure?",
+    "description": "Adobe's $13.1 billion online-sales tally is a strong result. Reading the household economy through it takes more care.",
+    "url": "https://thenorthstarledger.com/business/black-friday-record-household-budget-2026",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/black%20friday": {
+    "type": "tag",
+    "title": "Black Friday archive",
+    "description": "Articles tagged Black Friday. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/black%20friday",
+    "indexable": false
+  },
+  "/tag/holiday%20shopping": {
+    "type": "tag",
+    "title": "holiday shopping archive",
+    "description": "Articles tagged holiday shopping. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/holiday%20shopping",
+    "indexable": false
+  },
+  "/tag/household%20budgets": {
+    "type": "tag",
+    "title": "Household Budgets archive",
+    "description": "Articles tagged Household Budgets. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/household%20budgets",
+    "indexable": false
+  },
+  "/tag/retail": {
+    "type": "tag",
+    "title": "retail archive",
+    "description": "Articles tagged retail. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/retail",
+    "indexable": false
+  },
+  "/us/macys-parade-saturday-safety-2026": {
+    "type": "article",
+    "title": "Macy's Parade Moved. The Safety Test Did Not.",
+    "description": "A storm moved the 100th Thanksgiving parade to Saturday. The revised schedule is straightforward; the public-safety responsibility does not end with a new date.",
+    "url": "https://thenorthstarledger.com/us/macys-parade-saturday-safety-2026",
     "indexable": true
   },
   "/tag/macys%20parade": {
@@ -438,13 +473,6 @@
     "title": "GDP archive",
     "description": "Articles tagged GDP. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/gdp",
-    "indexable": false
-  },
-  "/tag/household%20budgets": {
-    "type": "tag",
-    "title": "Household Budgets archive",
-    "description": "Articles tagged Household Budgets. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/household%20budgets",
     "indexable": false
   },
   "/tag/inflation": {
@@ -4575,13 +4603,6 @@
     "title": "Withdrawn: Retail Industry Adapts to Omnichannel Consumer Behavior",
     "description": "Withdrawal record dated October 28, 2026: a development/mock template was presented as a news account.",
     "url": "https://thenorthstarledger.com/business/retail-industry-adapts-to-omnichannel-consumer-behavior",
-    "indexable": false
-  },
-  "/tag/retail": {
-    "type": "tag",
-    "title": "retail archive",
-    "description": "Articles tagged retail. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/retail",
     "indexable": false
   },
   "/tag/e-commerce": {
