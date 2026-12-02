@@ -1,0 +1,86 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-02T16:17:19.522847+00:00",
+    "summary": "AI-assisted documentary review of the December 1 House action, Senate-amended bill provisions, official White House position, NRDC response and independent Reuters, NBC, NPR and The Hill reporting. Checked final versus procedural votes, passage versus signature, qualified review and lawsuit deadlines, and attributed data-center ratepayer provisions. Construction and household-bill consequences are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, legal advice or original reporting. Evidence cutoff: 2026-12-02T16:17:19.522847+00:00. No presidential signature was established in the reviewed record. No project-specific permits, utility tariffs, future regulatory decisions, completed construction or household savings were verified. Forecast benefits were not independently modeled. Primary-text checks cover cited provisions, not every section or legal interaction. Source outlets are independent reporting operations; their vote figures refer to the same official event. Archival CC BY-SA photograph is contextual, not documentation of passage or a newly permitted project.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#permitting-reform-power-ratepayer-test-2026",
+    "sources": [
+      "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk",
+      "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions",
+      "https://www.investing.com/news/commodities-news/us-house-passes-landmark-energy-permitting-bill-5059970",
+      "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+      "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again",
+      "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill",
+      "https://www.congress.gov/bill/119th-congress/house-bill/2347/text",
+      "https://www.nrdc.org/press-releases/house-passes-bipartisan-american-affordability-and-jobs-act-2026"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "6c8c59ced0c9a79faf38387cbabe7b8a05308786db82a2af2dbf302a981ff737",
+    "claim_ledger": [
+      {
+        "claim": "House agreed to Senate amendment on December 1 at 5:53pm, 249-176; Senate passage November 19 was 62-33.",
+        "supporting_excerpt": "On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Reuters corroborates final passage and expected signature, not enactment.",
+        "supporting_excerpt": "House lawmakers voted 249-176 in favor of the Bipartisan American Affordability and Jobs Act, which passed the Senate last month. US President Donald Trump has said he will sign the bill into law.",
+        "source_url": "https://www.investing.com/news/commodities-news/us-house-passes-landmark-energy-permitting-bill-5059970",
+        "attribution": "independent-finding"
+      },
+      {
+        "claim": "Support coalition comprises 202 Republicans, 46 Democrats and one independent.",
+        "supporting_excerpt": "The vote was 249-176 — with 202 Republicans, 46 Democrats and one independent voting to pass the legislation.",
+        "source_url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Assessment and impact-statement deadlines are generally one and two years with statutory qualifications.",
+        "supporting_excerpt": "Except as provided in section 106(b)(1)(B) or paragraph (2) ... not later than the date that is 1 year ... Except as provided in paragraph (2) ... 2 years",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/text",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Specified judicial claims have a qualified 150-day limit and post-enactment comment participation condition.",
+        "supporting_excerpt": "is filed not later than 150 days ... the claim is filed by a party that submitted a substantive comment during a public comment period",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/text",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Computational load provisions require FERC pricing changes and crediting to prevent double recovery.",
+        "supporting_excerpt": "any incremental costs paid are credited to the annual transmission revenue requirement ... to prevent double recovery from other customers",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/text",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Transmission and interconnection measures seek faster grid construction and connections.",
+        "supporting_excerpt": "allowing federal regulators to approve the lines if states don’t act on them and by requiring regional electricity transmission planners to adopt a “consolidated” process",
+        "source_url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "NRDC supports transmission provisions while opposing overall environmental trade-offs.",
+        "supporting_excerpt": "We support the strong and necessary transmission provisions in the bill. The country needs a modern grid.",
+        "source_url": "https://www.nrdc.org/press-releases/house-passes-bipartisan-american-affordability-and-jobs-act-2026",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "White House estimates are prospective claims, not observed household outcomes.",
+        "supporting_excerpt": "delivering up to $922 in annual wage gains and $366 in increased annual savings, while unlocking up to $1.5 trillion in new investment",
+        "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Faster review does not by itself prove built capacity or lower bills; cost and accountability checklist is analysis.",
+        "supporting_excerpt": "The bill is agnostic about what gets built. It just wants to try and make building easier",
+        "source_url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}

@@ -530,5 +530,27 @@
     "title": "Black Friday Set a Record. What Did It Really Measure?",
     "completed_full_factcheck": false,
     "action": "Prepared sourced analysis with an organizational desk byline; separates observed online spending from forecasts and household-finance inference. Licensed illustrative stock image credited; no human review or independent replication claimed."
+  },
+  {
+    "slug": "permitting-reform-power-ratepayer-test-2026",
+    "path": "/politics/permitting-reform-power-ratepayer-test-2026",
+    "title": "Congress Passed Permitting Reform. Who Gets the Power?",
+    "reviewed_at": "2026-12-02T16:17:19.522847+00:00",
+    "status": "partial",
+    "completed_full_factcheck": false,
+    "summary": "AI-assisted documentary review of the December 1 House action, Senate-amended bill provisions, official White House position, NRDC response and independent Reuters, NBC, NPR and The Hill reporting. Checked final versus procedural votes, passage versus signature, qualified review and lawsuit deadlines, and attributed data-center ratepayer provisions. Construction and household-bill consequences are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, legal advice or original reporting. Evidence cutoff: 2026-12-02T16:17:19.522847+00:00. No presidential signature was established in the reviewed record. No project-specific permits, utility tariffs, future regulatory decisions, completed construction or household savings were verified. Forecast benefits were not independently modeled. Primary-text checks cover cited provisions, not every section or legal interaction. Source outlets are independent reporting operations; their vote figures refer to the same official event. Archival CC BY-SA photograph is contextual, not documentation of passage or a newly permitted project.",
+    "sources": [
+      "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk",
+      "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions",
+      "https://www.investing.com/news/commodities-news/us-house-passes-landmark-energy-permitting-bill-5059970",
+      "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+      "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+      "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again",
+      "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill",
+      "https://www.congress.gov/bill/119th-congress/house-bill/2347/text",
+      "https://www.nrdc.org/press-releases/house-passes-bipartisan-american-affordability-and-jobs-act-2026"
+    ],
+    "action": "Published sourced analysis with scoped documentary evidence; no human-review or projected-savings verification claimed."
   }
 ]

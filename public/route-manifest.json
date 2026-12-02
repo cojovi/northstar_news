@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/business/black-friday-record-household-budget-2026": {
+  "/politics/permitting-reform-power-ratepayer-test-2026": {
     "type": "article",
-    "title": "Black Friday Set a Record. What Did It Really Measure?",
-    "description": "Adobe's $13.1 billion online-sales tally is a strong result. Reading the household economy through it takes more care.",
-    "url": "https://thenorthstarledger.com/business/black-friday-record-household-budget-2026",
+    "title": "Congress Passed Permitting Reform. Who Gets the Power?",
+    "description": "A bipartisan vote promises faster building. Electricity customers need to watch what gets built and who pays for it.",
+    "url": "https://thenorthstarledger.com/politics/permitting-reform-power-ratepayer-test-2026",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/permitting%20reform": {
+    "type": "tag",
+    "title": "permitting reform archive",
+    "description": "Articles tagged permitting reform. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/permitting%20reform",
+    "indexable": false
+  },
+  "/tag/electricity": {
+    "type": "tag",
+    "title": "electricity archive",
+    "description": "Articles tagged electricity. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/electricity",
+    "indexable": false
+  },
+  "/tag/infrastructure": {
+    "type": "tag",
+    "title": "infrastructure archive",
+    "description": "Articles tagged infrastructure. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/infrastructure",
+    "indexable": false
+  },
+  "/tag/data%20centers": {
+    "type": "tag",
+    "title": "data centers archive",
+    "description": "Articles tagged data centers. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/data%20centers",
+    "indexable": false
+  },
+  "/business/black-friday-record-household-budget-2026": {
+    "type": "article",
+    "title": "Black Friday Set a Record. What Did It Really Measure?",
+    "description": "Adobe's $13.1 billion online-sales tally is a strong result. Reading the household economy through it takes more care.",
+    "url": "https://thenorthstarledger.com/business/black-friday-record-household-budget-2026",
     "indexable": true
   },
   "/tag/black%20friday": {
@@ -4085,13 +4120,6 @@
     "title": "Withdrawn: Infrastructure Investment Is Economic Investment",
     "description": "Withdrawal record dated October 28, 2026: a development/mock template was presented as a news account.",
     "url": "https://thenorthstarledger.com/opinion/infrastructure-investment-is-economic-investment",
-    "indexable": false
-  },
-  "/tag/infrastructure": {
-    "type": "tag",
-    "title": "infrastructure archive",
-    "description": "Articles tagged infrastructure. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/infrastructure",
     "indexable": false
   },
   "/world/middle-east-water-shortage-prompts-regional-cooperation": {
