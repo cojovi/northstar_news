@@ -552,5 +552,23 @@
       "https://www.nrdc.org/press-releases/house-passes-bipartisan-american-affordability-and-jobs-act-2026"
     ],
     "action": "Published sourced analysis with scoped documentary evidence; no human-review or projected-savings verification claimed."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-12-05T04:35:40Z",
+    "summary": "AI-assisted documentary check of the December 4 November Employment Situation, household and establishment summary tables, BLS survey methodology and CNBC's December 4 report. Checked payroll stagnation, the lower unemployment rate alongside labor-force contraction, revised September and October gains, involuntary part-time improvement, unchanged average hours and nominal earnings. Survey interpretation and household-budget implications are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check or original reporting. Evidence cutoff: December 5, 2026, 04:35 UTC. BLS estimates were not independently reproduced or audited; CNBC independently reports the release but uses the same underlying official dataset. Initial unparameterized BLS and CNBC canonical variants returned stale material; dated November summary/table variants and the updated CNBC AMP report were checked instead. The retrieved BLS technical note is dated October 2 and supports general methodology only; no November-specific sampling interval is asserted. No individual transitions, labor-force departure motives, real-wage result, AI or tariff causation, recession determination or future Federal Reserve action is established. Preliminary estimates and seasonal adjustments can be revised. Hero is an AI-generated editorial concept, not documentary evidence.",
+    "sources": [
+      "https://www.bls.gov/news.release/empsit.nr0.htm?verification=20261205T0428Z",
+      "https://www.bls.gov/news.release/empsit.a.htm?core_check=20261205",
+      "https://www.bls.gov/news.release/empsit.b.htm?core_check=20261205",
+      "https://www.bls.gov/news.release/empsit.tn.htm",
+      "https://www.cnbc.com/amp/2026/12/04/jobs-report-november-2026-.html"
+    ],
+    "slug": "november-jobs-payrolls-unemployment-two-surveys",
+    "path": "/business/november-jobs-payrolls-unemployment-two-surveys",
+    "title": "Payrolls Stalled. Why Did Unemployment Fall?",
+    "completed_full_factcheck": false,
+    "action": "Prepared sourced analysis with an organizational desk byline; distinguishes the two surveys, net labor-force changes, downward revisions and improving underemployment. No human review, independent dataset replication or policy-causation finding claimed. AI-generated conceptual hero credited separately from documentary sources."
   }
 ]

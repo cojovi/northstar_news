@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/politics/permitting-reform-power-ratepayer-test-2026": {
+  "/business/november-jobs-payrolls-unemployment-two-surveys": {
     "type": "article",
-    "title": "Congress Passed Permitting Reform. Who Gets the Power?",
-    "description": "A bipartisan vote promises faster building. Electricity customers need to watch what gets built and who pays for it.",
-    "url": "https://thenorthstarledger.com/politics/permitting-reform-power-ratepayer-test-2026",
+    "title": "Payrolls Stalled. Why Did Unemployment Fall?",
+    "description": "November's jobs report pairs flat payrolls with a lower jobless rate. Two surveys, a smaller labor force and downward revisions explain the uneasy combination.",
+    "url": "https://thenorthstarledger.com/business/november-jobs-payrolls-unemployment-two-surveys",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/jobs%20report": {
+    "type": "tag",
+    "title": "jobs report archive",
+    "description": "Articles tagged jobs report. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/jobs%20report",
+    "indexable": false
+  },
+  "/tag/unemployment": {
+    "type": "tag",
+    "title": "unemployment archive",
+    "description": "Articles tagged unemployment. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/unemployment",
+    "indexable": false
+  },
+  "/tag/labor%20force": {
+    "type": "tag",
+    "title": "labor force archive",
+    "description": "Articles tagged labor force. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/labor%20force",
+    "indexable": false
+  },
+  "/tag/wages": {
+    "type": "tag",
+    "title": "wages archive",
+    "description": "Articles tagged wages. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/wages",
+    "indexable": false
+  },
+  "/politics/permitting-reform-power-ratepayer-test-2026": {
+    "type": "article",
+    "title": "Congress Passed Permitting Reform. Who Gets the Power?",
+    "description": "A bipartisan vote promises faster building. Electricity customers need to watch what gets built and who pays for it.",
+    "url": "https://thenorthstarledger.com/politics/permitting-reform-power-ratepayer-test-2026",
     "indexable": true
   },
   "/tag/permitting%20reform": {
