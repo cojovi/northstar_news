@@ -570,5 +570,22 @@
     "title": "Payrolls Stalled. Why Did Unemployment Fall?",
     "completed_full_factcheck": false,
     "action": "Prepared sourced analysis with an organizational desk byline; distinguishes the two surveys, net labor-force changes, downward revisions and improving underemployment. No human review, independent dataset replication or policy-causation finding claimed. AI-generated conceptual hero credited separately from documentary sources."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-12-07T17:02:05Z",
+    "summary": "AI-assisted documentary check of CENTCOM's December 6 preliminary assessment, Sean Parnell's terminology announcement and AeroTime and The Hill coverage. Checked the December 4 emergency-ejection date, preliminary attribution to incorrect targeting by another U.S. aircraft, ongoing investigation, attributed threat environment and pilot condition. Compared stronger headline wording with the narrower primary statement. Accountability standards are analysis, not investigative findings.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or independent reconstruction. Evidence cutoff: 2026-12-07T17:02:05Z. No final investigative report, cockpit records, mission timeline, identified responsible platform, weapon discharge or impact, negligence or concealment is established. Independent outlets report the same official statements, not independent causal findings. No Iranian shootdown, rescue-vessel capture or vessel identity is authenticated. The new terminology does not establish changed operational rules. AI-generated conceptual hero via Higgsfield is not documentary evidence.",
+    "sources": [
+      "https://x.com/CENTCOM/status/2129674865745523185",
+      "https://x.com/SeanParnellASW/status/2129675585991418085",
+      "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran",
+      "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire"
+    ],
+    "slug": "f16-incorrect-targeting-accountability",
+    "path": "/us/f16-incorrect-targeting-accountability",
+    "title": "The Pentagon Changed the Label. The F-16 Questions Remain.",
+    "completed_full_factcheck": false,
+    "action": "Published sourced analysis with an Organization desk byline; preserves preliminary attribution and distinguishes terminology from investigative findings. No human review or independent causal reconstruction claimed. Conceptual AI image is explicitly disclosed."
   }
 ]

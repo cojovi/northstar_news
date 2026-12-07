@@ -1,0 +1,87 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-07T17:02:05Z",
+    "summary": "AI-assisted documentary check of CENTCOM's December 6 preliminary assessment, Sean Parnell's terminology announcement and AeroTime and The Hill coverage. Checked the December 4 emergency-ejection date, preliminary attribution to incorrect targeting by another U.S. aircraft, ongoing investigation, attributed threat environment and pilot condition. Compared stronger headline wording with the narrower primary statement. Accountability standards are analysis, not investigative findings.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or independent reconstruction. Evidence cutoff: 2026-12-07T17:02:05Z. No final investigative report, cockpit records, mission timeline, identified responsible platform, weapon discharge or impact, negligence or concealment is established. Independent outlets report the same official statements, not independent causal findings. No Iranian shootdown, rescue-vessel capture or vessel identity is authenticated. The new terminology does not establish changed operational rules. AI-generated conceptual hero via Higgsfield is not documentary evidence.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#f16-incorrect-targeting-accountability",
+    "sources": [
+      "https://x.com/CENTCOM/status/2129674865745523185",
+      "https://x.com/SeanParnellASW/status/2129675585991418085",
+      "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran",
+      "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "c6b78897e5035c526bed316b02894f5ccecbd3e7a7cc789cbbc2a714e16e6c6a",
+    "claim_ledger": [
+      {
+        "claim": "CENTCOM on December 6 preliminarily links the December 4 F-16 pilot emergency ejection to incorrect targeting by another U.S. aircraft.",
+        "supporting_excerpt": "CENTCOM\u2019s preliminary assessment indicates that a U.S. Air Force F-16 pilot conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft.",
+        "source_url": "https://x.com/CENTCOM/status/2129674865745523185",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The investigation remains ongoing and the pilot remains in good condition.",
+        "supporting_excerpt": "A full investigation into the circumstances of the incident is ongoing. The pilot remains in good condition.",
+        "source_url": "https://x.com/CENTCOM/status/2129674865745523185",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "CENTCOM attributes the surrounding environment to multiple IRGC aerial drone and missile threats against shipping and American forces near Hormuz; this is the command account, not independent reconstruction.",
+        "supporting_excerpt": "The incident occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz.",
+        "source_url": "https://x.com/CENTCOM/status/2129674865745523185",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Parnell announced retirement of friendly fire terminology in consultation with the president; his rationale was accurate terminology for warfighters.",
+        "supporting_excerpt": "There is nothing 'friendly' about so-called friendly fire. In consultation with the President, the Department of War will retire the term 'friendly fire.' The fog of conflict can be chaotic, so we owe our warfighters the most accurate terminology. Going forward, the Department will use 'Incorrect Targeting' to describe the engagement of U.S. or allied forces by friendly units.",
+        "source_url": "https://x.com/SeanParnellASW/status/2129675585991418085",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The reviewed CENTCOM statement does not identify the other aircraft type, weapon discharge or impact; it does not describe the F-16 mission.",
+        "supporting_excerpt": "CENTCOM did not identify the type of US aircraft involved or confirm that it had fired on the F-16. ... CENTCOM did not describe the F-16\u2019s mission at the time of the incident.",
+        "source_url": "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran",
+        "attribution": "uncertain"
+      },
+      {
+        "claim": "The Hill uses stronger downing/strike wording while its body acknowledges a preliminary assessment and ongoing investigation.",
+        "supporting_excerpt": "U.S. Central Command (Centcom) on Sunday confirmed that friendly fire struck the U.S. military F-16 fighter jet ... according to a preliminary assessment. ... The investigation into the incident remains ongoing.",
+        "source_url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Independent coverage of the same statements does not independently establish the physical sequence; primary wording controls this article.",
+        "supporting_excerpt": "CENTCOM did not identify the type of US aircraft involved or confirm that it had fired on the F-16.",
+        "source_url": "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "The terminology announcement alone does not establish negligence, concealment, restricted investigation or changed operational rules.",
+        "supporting_excerpt": "Going forward, the Department will use 'Incorrect Targeting' to describe the engagement of U.S. or allied forces by friendly units.",
+        "source_url": "https://x.com/SeanParnellASW/status/2129675585991418085",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Proposed questions about identification, targeting, any weapon release, effects, safeguards, timelines and corrective action are accountability standards, not findings.",
+        "supporting_excerpt": "A full investigation into the circumstances of the incident is ongoing.",
+        "source_url": "https://x.com/CENTCOM/status/2129674865745523185",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Calls for a releasable account and verifiable oversight endpoints balance operational secrecy and accountability; no such steps are claimed as already announced.",
+        "supporting_excerpt": "A full investigation into the circumstances of the incident is ongoing.",
+        "source_url": "https://x.com/CENTCOM/status/2129674865745523185",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "AeroTime reports competing prior accounts and unresolved identity of the vessel Iran claimed to seize; this article authenticates neither a shootdown nor a captured rescue boat.",
+        "supporting_excerpt": "CENTCOM\u2019s December 6, 2026, statement did not address the alleged seizure. It remains unclear whether the vessel involved in the rescue and the one Iran claimed to have captured were the same.",
+        "source_url": "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran",
+        "attribution": "uncertain"
+      }
+    ]
+  }
+}

@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/business/november-jobs-payrolls-unemployment-two-surveys": {
+  "/us/f16-incorrect-targeting-accountability": {
     "type": "article",
-    "title": "Payrolls Stalled. Why Did Unemployment Fall?",
-    "description": "November's jobs report pairs flat payrolls with a lower jobless rate. Two surveys, a smaller labor force and downward revisions explain the uneasy combination.",
-    "url": "https://thenorthstarledger.com/business/november-jobs-payrolls-unemployment-two-surveys",
+    "title": "The Pentagon Changed the Label. The F-16 Questions Remain.",
+    "description": "CENTCOM links a pilot's emergency ejection to incorrect targeting in a preliminary assessment. A new term for friendly fire does not settle what happened.",
+    "url": "https://thenorthstarledger.com/us/f16-incorrect-targeting-accountability",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/f-16": {
+    "type": "tag",
+    "title": "F-16 archive",
+    "description": "Articles tagged F-16. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/f-16",
+    "indexable": false
+  },
+  "/tag/centcom": {
+    "type": "tag",
+    "title": "CENTCOM archive",
+    "description": "Articles tagged CENTCOM. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/centcom",
+    "indexable": false
+  },
+  "/tag/military%20accountability": {
+    "type": "tag",
+    "title": "military accountability archive",
+    "description": "Articles tagged military accountability. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/military%20accountability",
+    "indexable": false
+  },
+  "/tag/strait%20of%20hormuz": {
+    "type": "tag",
+    "title": "Strait of Hormuz archive",
+    "description": "Articles tagged Strait of Hormuz. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/strait%20of%20hormuz",
+    "indexable": false
+  },
+  "/business/november-jobs-payrolls-unemployment-two-surveys": {
+    "type": "article",
+    "title": "Payrolls Stalled. Why Did Unemployment Fall?",
+    "description": "November's jobs report pairs flat payrolls with a lower jobless rate. Two surveys, a smaller labor force and downward revisions explain the uneasy combination.",
+    "url": "https://thenorthstarledger.com/business/november-jobs-payrolls-unemployment-two-surveys",
     "indexable": true
   },
   "/tag/jobs%20report": {
