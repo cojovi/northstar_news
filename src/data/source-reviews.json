@@ -587,5 +587,21 @@
     "title": "The Pentagon Changed the Label. The F-16 Questions Remain.",
     "completed_full_factcheck": false,
     "action": "Published sourced analysis with an Organization desk byline; preserves preliminary attribution and distinguishes terminology from investigative findings. No human review or independent causal reconstruction claimed. Conceptual AI image is explicitly disclosed."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-12-10T05:31:45.693449+00:00",
+    "summary": "AI-assisted documentary review of the governor's December 8, 2026 transcript, its displayed date in retrieved primary HTML, FOX 5 reporting with an attributed NYPD statement, and the short Associated Press alert via ABC News. Checked station expansion, annual assignment versus simultaneous staffing, contingency training versus present deployment, holiday duration and the separate daily police increase. Safety-evaluation proposals are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or an independent effectiveness study. Evidence cutoff: 2026-12-10T05:31:45.693449+00:00. No station list, shift schedule, incremental Guard headcount, expansion-specific cost, independently checked crime series or causal safety effect was established. FOX 5 and AP report the same announcement; independent outlets do not constitute independent measurement of its results. AP source is a short alert, not a full investigation. No victim identification, suspect biography, charge or adjudication is asserted. Archival April 2022 licensed photograph is contextual, not evidence of the announced deployment.",
+    "sources": [
+      "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+      "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+      "https://abcnews.com/US/wireStory/nypd-added-100-officers-day-subways-attack-chinese-138760104"
+    ],
+    "slug": "nyc-subway-national-guard-expansion-safety-test",
+    "path": "/us/nyc-subway-national-guard-expansion-safety-test",
+    "title": "More Subway Stations, More Troops? What New York's Safety Expansion Actually Says",
+    "completed_full_factcheck": false,
+    "action": "Published sourced analysis with an organizational desk byline; no human review, on-scene reporting or independently measured safety improvement claimed. Licensed archival photograph credited and linked separately."
   }
 ]

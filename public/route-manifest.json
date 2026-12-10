@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/us/f16-incorrect-targeting-accountability": {
+  "/us/nyc-subway-national-guard-expansion-safety-test": {
     "type": "article",
-    "title": "The Pentagon Changed the Label. The F-16 Questions Remain.",
-    "description": "CENTCOM links a pilot's emergency ejection to incorrect targeting in a preliminary assessment. A new term for friendly fire does not settle what happened.",
-    "url": "https://thenorthstarledger.com/us/f16-incorrect-targeting-accountability",
+    "title": "More Subway Stations, More Troops? What New York's Safety Expansion Actually Says",
+    "description": "Hochul is extending National Guard coverage to 35 more stations. The harder test is whether the added presence delivers safer trips.",
+    "url": "https://thenorthstarledger.com/us/nyc-subway-national-guard-expansion-safety-test",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/new%20york%20city": {
+    "type": "tag",
+    "title": "New York City archive",
+    "description": "Articles tagged New York City. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/new%20york%20city",
+    "indexable": false
+  },
+  "/tag/subway%20safety": {
+    "type": "tag",
+    "title": "subway safety archive",
+    "description": "Articles tagged subway safety. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/subway%20safety",
+    "indexable": false
+  },
+  "/tag/national%20guard": {
+    "type": "tag",
+    "title": "National Guard archive",
+    "description": "Articles tagged National Guard. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/national%20guard",
+    "indexable": false
+  },
+  "/tag/public%20accountability": {
+    "type": "tag",
+    "title": "public accountability archive",
+    "description": "Articles tagged public accountability. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/public%20accountability",
+    "indexable": false
+  },
+  "/us/f16-incorrect-targeting-accountability": {
+    "type": "article",
+    "title": "The Pentagon Changed the Label. The F-16 Questions Remain.",
+    "description": "CENTCOM links a pilot's emergency ejection to incorrect targeting in a preliminary assessment. A new term for friendly fire does not settle what happened.",
+    "url": "https://thenorthstarledger.com/us/f16-incorrect-targeting-accountability",
     "indexable": true
   },
   "/tag/f-16": {
@@ -361,13 +396,6 @@
     "title": "Public safety archive",
     "description": "Articles tagged Public safety. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/public%20safety",
-    "indexable": false
-  },
-  "/tag/new%20york%20city": {
-    "type": "tag",
-    "title": "New York City archive",
-    "description": "Articles tagged New York City. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/new%20york%20city",
     "indexable": false
   },
   "/business/huang-return-board-investigation-accountability": {

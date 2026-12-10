@@ -1,0 +1,86 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-10T05:31:45.693449+00:00",
+    "summary": "AI-assisted documentary review of the governor's December 8, 2026 transcript, its displayed date in retrieved primary HTML, FOX 5 reporting with an attributed NYPD statement, and the short Associated Press alert via ABC News. Checked station expansion, annual assignment versus simultaneous staffing, contingency training versus present deployment, holiday duration and the separate daily police increase. Safety-evaluation proposals are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or an independent effectiveness study. Evidence cutoff: 2026-12-10T05:31:45.693449+00:00. No station list, shift schedule, incremental Guard headcount, expansion-specific cost, independently checked crime series or causal safety effect was established. FOX 5 and AP report the same announcement; independent outlets do not constitute independent measurement of its results. AP source is a short alert, not a full investigation. No victim identification, suspect biography, charge or adjudication is asserted. Archival April 2022 licensed photograph is contextual, not evidence of the announced deployment.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#nyc-subway-national-guard-expansion-safety-test",
+    "sources": [
+      "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+      "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+      "https://abcnews.com/US/wireStory/nypd-added-100-officers-day-subways-attack-chinese-138760104"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "702ad075a186c14d6b7cbcaec9e7fc0f5abb7026e8adba1d8ca262f64ea6c9d2",
+    "claim_ledger": [
+      {
+        "claim": "Primary page displays December 8, 2026.",
+        "supporting_excerpt": "December 8, 2026",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Expansion adds 35 stations and brings reach to more than 200.",
+        "supporting_excerpt": "expanding our National Guard presence to another 35 subway stations, bringing their reach to more than 200 stations",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Over 500 assigned throughout year is not simultaneous staffing.",
+        "supporting_excerpt": "Throughout this year, we've had over 500 National Guard members assigned to subway stations",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "300 directed to train as contingency, not 300 deployed now.",
+        "supporting_excerpt": "train another 300 guardsmen and women, so I'm ready to scale up National Guard's presence on our subways if more are needed",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Increased presence at least through holiday season, likely beyond.",
+        "supporting_excerpt": "at least through the end of the holiday season, likely beyond",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "NYPD daily increase is 100 officers, separately reported by AP.",
+        "supporting_excerpt": "NYPD has added 100 officers per day to subways since attack on Chinese chef. National Guard adds patrols in 35 stations.",
+        "source_url": "https://abcnews.com/US/wireStory/nypd-added-100-officers-day-subways-attack-chinese-138760104",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "FOX 5 reports deployment-information limits and directly attributes NYPD statement.",
+        "supporting_excerpt": "The NYPD has not disclosed specifics on how or where the 100 additional daily transit officers are being deployed",
+        "source_url": "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Primary identifies NYPD policing responsibility and supplemental state role.",
+        "supporting_excerpt": "Everyone knows that it is the responsibility of the NYPD to police the subways",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "No expansion-specific cost is established by cited state funding references.",
+        "supporting_excerpt": "the unprecedented $154 million we already provide the city to increase NYPD patrols in our subways, and a $77 million commitment to continue funding this year",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Reported historic crime lows remain attributed, not independently verified.",
+        "supporting_excerpt": "we've made progress in driving down subway crime to historic lows",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Evaluation proposals and no causal finding are analysis of announcement limits.",
+        "supporting_excerpt": "bringing their reach to more than 200 stations across New York City",
+        "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}
