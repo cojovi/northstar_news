@@ -1,0 +1,98 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-12T18:00:43.448611+00:00",
+    "summary": "AI-assisted documentary review of the House clerk roll call, Congress.gov published introduced text and displayed status, and independent Reuters reporting by Richard Cowan. Checked passage versus enactment, new purchases versus retained holdings, covered families, advance sale notices, qualified exceptions, fees and the enactment-based effective date. Accountability and remaining-conflict judgments are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, legal advice or original reporting. Evidence cutoff: 2026-12-12T18:00:43.448611+00:00. Congress.gov displays only the introduced December 4 version; a separate engrossed House version and line-by-line amendment reconciliation were not authenticated. Reuters corroborates the passed measure's core purchase restriction, retained holdings and sale notices, not every introduced-text clause. Detailed statutory discussion is explicitly limited to the published introduced text. No enactment, individual misconduct, enforcement performance or future Senate outcome is established. Archival 2010 photograph is contextual, not documentation of the vote.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#house-stock-ban-what-happens-to-shares",
+    "sources": [
+      "https://clerk.house.gov/Votes/2026346",
+      "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+      "https://www.usnews.com/news/politics/articles/2026-12-09/us-house-passes-ban-on-government-officials-buying-stocks"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "9d94264de03bfba1687435cf7b157a5d60747a0b242d78345277233c91af3857",
+    "claim_ledger": [
+      {
+        "claim": "House passed H.R.11235 on December 9, 296\u2013126.",
+        "source_url": "https://clerk.house.gov/Votes/2026346",
+        "supporting_excerpt": "H.R. 11235; Stop Insider Trading Act; Passed; 296; 126",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The displayed status is Passed House and the sole published text is introduced December 4.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "This bill has the status Passed House ... There is one version of the bill. ... Shown Here: Introduced in House (12/04/2026)",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Reuters corroborates passage, permits retained holdings and reports uncertainty over Senate action and signature.",
+        "source_url": "https://www.usnews.com/news/politics/articles/2026-12-09/us-house-passes-ban-on-government-officials-buying-stocks",
+        "supporting_excerpt": "The legislation passed the House by a vote of 296-126 ... They would, however, continue to be able to hold stocks they already hold. ... It is unclear, however, whether the Senate will attempt to pass the bill",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Coverage extends to Congress, president, vice president, Supreme Court justices, spouses and dependent children.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "A Member of Congress ... A dependent child ... or a spouse ... The President ... The Vice President ... A Supreme Court Justice",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Published introduced text prohibits purchases of covered investments including synthetic interests.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "no covered individual may purchase a covered investment ... any comparable economic interest acquired through synthetic means, such as the use of a derivative",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Sale notices precede sales by seven to fourteen calendar days and specify date, description and shares.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "publicly disclosed at least 7 calendar days, and no more than 14 calendar days, prior to the sale ... The projected date ... A description ... The number of shares",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Published introduced text provides fund, small-business and qualified-trust exclusions.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "an excepted investment fund ... an interest in a small business concern ... investments held in a trust if no covered individual has any authority over a trustee",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Occupational and same-investment dividend reinvestment exceptions are qualified.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "as a function of the primary occupation ... made as a part of compensation from an employer ... reinvesting dividends ... into the same covered investment automatically or without delay",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Fees combine greater of $2000 or 10 percent with defined net gain; prohibited purchases require sale.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "$2,000 or ten percent of the value of the transaction ... whichever is greater ... the net gain realized ... be required to sell a covered investment purchased in violation",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Official and campaign fund sources are restricted; ethics offices administer and may issue interpretative guidance.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "may not pay any of the fees ... Members\u2019 Representational Allowance ... Any contribution ... Each supervising ethics office may issue interpretative guidance",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Effective date is 180 days after enactment, not House passage.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+        "supporting_excerpt": "180 days after the date of enactment of this Act",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Reuters reports some opponents sought divestiture, and 83 Democrats supported passage.",
+        "source_url": "https://www.usnews.com/news/politics/articles/2026-12-09/us-house-passes-ban-on-government-officials-buying-stocks",
+        "supporting_excerpt": "with 83 Democrats joining nearly all Republicans ... Many Democrats opposing the bill ... supported legislation requiring the divestment of all stocks and prohibition on new purchases",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Retained holdings may preserve incentives; disclosure utility and enforcement consistency remain evaluation questions, not findings of misconduct.",
+        "source_url": "https://www.usnews.com/news/politics/articles/2026-12-09/us-house-passes-ban-on-government-officials-buying-stocks",
+        "supporting_excerpt": "They would, however, continue to be able to hold stocks they already hold.",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}

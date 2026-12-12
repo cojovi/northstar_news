@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/us/nyc-subway-national-guard-expansion-safety-test": {
+  "/politics/house-stock-ban-what-happens-to-shares": {
     "type": "article",
-    "title": "More Subway Stations, More Troops? What New York's Safety Expansion Actually Says",
-    "description": "Hochul is extending National Guard coverage to 35 more stations. The harder test is whether the added presence delivers safer trips.",
-    "url": "https://thenorthstarledger.com/us/nyc-subway-national-guard-expansion-safety-test",
+    "title": "The House Passed a Stock Ban. What Happens to the Shares?",
+    "description": "A bipartisan vote targets new purchases by top officials. The harder test is what happens to the financial interests they already own.",
+    "url": "https://thenorthstarledger.com/politics/house-stock-ban-what-happens-to-shares",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/congress": {
+    "type": "tag",
+    "title": "congress archive",
+    "description": "Articles tagged congress. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/congress",
+    "indexable": false
+  },
+  "/tag/stock%20trading": {
+    "type": "tag",
+    "title": "stock trading archive",
+    "description": "Articles tagged stock trading. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/stock%20trading",
+    "indexable": false
+  },
+  "/tag/government%20ethics": {
+    "type": "tag",
+    "title": "government ethics archive",
+    "description": "Articles tagged government ethics. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/government%20ethics",
+    "indexable": false
+  },
+  "/tag/financial%20disclosure": {
+    "type": "tag",
+    "title": "financial disclosure archive",
+    "description": "Articles tagged financial disclosure. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/financial%20disclosure",
+    "indexable": false
+  },
+  "/us/nyc-subway-national-guard-expansion-safety-test": {
+    "type": "article",
+    "title": "More Subway Stations, More Troops? What New York's Safety Expansion Actually Says",
+    "description": "Hochul is extending National Guard coverage to 35 more stations. The harder test is whether the added presence delivers safer trips.",
+    "url": "https://thenorthstarledger.com/us/nyc-subway-national-guard-expansion-safety-test",
     "indexable": true
   },
   "/tag/new%20york%20city": {
@@ -872,13 +907,6 @@
     "title": "Justice Department archive",
     "description": "Articles tagged Justice Department. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/justice%20department",
-    "indexable": false
-  },
-  "/tag/congress": {
-    "type": "tag",
-    "title": "congress archive",
-    "description": "Articles tagged congress. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/congress",
     "indexable": false
   },
   "/tag/due%20process": {
