@@ -619,5 +619,25 @@
     "title": "The House Passed a Stock Ban. What Happens to the Shares?",
     "completed_full_factcheck": false,
     "action": "Published sourced analysis with registered Organization desk attribution; no human review claimed. Introduced-text scope is explicit; no enactment or individual misconduct asserted."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-12-15T06:30:00+00:00",
+    "summary": "AI-assisted documentary review of the December 14 White House signed joint statement, leaders' on-record remarks carried by PBS, VNA description, AP reporting, November USTR proposed-action notice and historical October 2025 framework. Checked substantial conclusion versus final ART signature and entry into force, attributed market-access and commercial announcements, and separate proposed U.S. duties. Commercial and fiscal accountability judgments are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or customs advice. Evidence cutoff: December 15, 2026, 06:30 UTC. Signing-video transcript and page were retrieved; full audiovisual playback and translation were not independently authenticated. VNA narration mainly covers summit participation; its description identifies the joint statement. No final ART annexes, current product-specific rates, entry-into-force date, commercial contracts, financing terms, deliveries or deficit forecast were authenticated. AP trade figures were not reconciled and are not used as a statistical baseline. November Section 301 notice is a proposal, not proof of a final December tariff schedule. October 2025 framework is historical context only. Generated seaport hero is conceptual, not documentary evidence.",
+    "sources": [
+      "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+      "https://www.youtube.com/watch?v=DvbFj4tmyPU",
+      "https://www.youtube.com/watch?v=lSRRcCia9Sw",
+      "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+      "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Vietnam%20FRN%20Final%20Signed.pdf",
+      "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+      "https://www.whitehouse.gov/briefings-statements/2025/10/joint-statement-on-united-states-vietnam-framework-for-an-agreement-on-reciprocal-fair-and-balanced-trade/"
+    ],
+    "slug": "us-vietnam-trade-signing-tariff-implementation",
+    "path": "/business/us-vietnam-trade-signing-tariff-implementation",
+    "title": "Trump and Vietnam Signed a Trade Statement. The Tariff Clock Is Another Matter.",
+    "completed_full_factcheck": false,
+    "action": "Published sourced analysis with the registered Organization desk byline. Separates signed declaration from final ART implementation and commercial announcements from realized exports; no human review or verified current tariff schedule claimed. Newly generated conceptual hero is explicitly credited."
   }
 ]

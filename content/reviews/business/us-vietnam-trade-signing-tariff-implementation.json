@@ -1,0 +1,96 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-15T06:30:00+00:00",
+    "summary": "AI-assisted documentary review of the December 14 White House signed joint statement, leaders' on-record remarks carried by PBS, VNA description, AP reporting, November USTR proposed-action notice and historical October 2025 framework. Checked substantial conclusion versus final ART signature and entry into force, attributed market-access and commercial announcements, and separate proposed U.S. duties. Commercial and fiscal accountability judgments are analysis.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or customs advice. Evidence cutoff: December 15, 2026, 06:30 UTC. Signing-video transcript and page were retrieved; full audiovisual playback and translation were not independently authenticated. VNA narration mainly covers summit participation; its description identifies the joint statement. No final ART annexes, current product-specific rates, entry-into-force date, commercial contracts, financing terms, deliveries or deficit forecast were authenticated. AP trade figures were not reconciled and are not used as a statistical baseline. November Section 301 notice is a proposal, not proof of a final December tariff schedule. October 2025 framework is historical context only. Generated seaport hero is conceptual, not documentary evidence.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#us-vietnam-trade-signing-tariff-implementation",
+    "sources": [
+      "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+      "https://www.youtube.com/watch?v=DvbFj4tmyPU",
+      "https://www.youtube.com/watch?v=lSRRcCia9Sw",
+      "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+      "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Vietnam%20FRN%20Final%20Signed.pdf",
+      "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+      "https://www.whitehouse.gov/briefings-statements/2025/10/joint-statement-on-united-states-vietnam-framework-for-an-agreement-on-reciprocal-fair-and-balanced-trade/"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "c748cb3c00dc9e3bd2a7c3dd24264cdd9369b35446d1bbeff85166031a4cfc13",
+    "claim_ledger": [
+      {
+        "claim": "Signed December 14 declaration records substantial conclusion, with ART signature and entry into force still ahead.",
+        "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+        "supporting_excerpt": "have reached substantial conclusion in their negotiations ... will now begin their respective necessary internal processes to prepare the ART for signature and entry into force.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Declaration builds on 2000 trade agreement and 2007 framework.",
+        "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+        "supporting_excerpt": "signed in 2000 ... signed in 2007",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Trump says remaining formal agreement details will be finalized; interpreted To Lam describes a declaration.",
+        "source_url": "https://www.youtube.com/watch?v=DvbFj4tmyPU",
+        "supporting_excerpt": "[3:53] The process of finalizing the last remaining details of the formal agreement begins immediately ... [5:00] President Trump and I will be signing a declaration announcing the conclusion of the negotiations",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "VNA description identifies signed joint statement; narration mainly discusses summit.",
+        "source_url": "https://www.youtube.com/watch?v=lSRRcCia9Sw",
+        "supporting_excerpt": "Vietnam and the US on December 14 afternoon (US time) signed a joint statement concluding negotiations",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Trump describes almost-all tariff elimination, non-tariff barriers and specified sectors, IP and defense purchases.",
+        "source_url": "https://www.youtube.com/watch?v=DvbFj4tmyPU",
+        "supporting_excerpt": "[2:39] Vietnam will eliminate tariffs on almost all U.S. exports and remove other non-tariff barriers ... vehicles, medical devices, meat, pharmaceutical products, and energy exports ... intellectual property protections ... defense equipment",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "AP attributes industrial-zero and almost-all agriculture-zero description to Greer.",
+        "source_url": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+        "supporting_excerpt": "reduce all of its tariffs on American industrial goods to zero for everything and almost everything on agriculture will go to zero",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Historical 2025 framework describes preferences, 20 percent reciprocal rate and specified zero treatment, not a verified current schedule.",
+        "source_url": "https://www.whitehouse.gov/briefings-statements/2025/10/joint-statement-on-united-states-vietnam-framework-for-an-agreement-on-reciprocal-fair-and-balanced-trade/",
+        "supporting_excerpt": "Viet Nam will provide preferential market access for substantially all U.S. industrial and agricultural exports ... maintain at 20 percent ... identify products ... zero percent",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "November 25 USTR proposal discusses up to 35 percent net of existing Section 301 tariffs, exemptions and conditional 20 percent adjustment.",
+        "source_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "supporting_excerpt": "proposes ... tariffs of up to 35 percent, net of existing Section 301 tariffs ... exemptions ... commitments and a tariff rate of 20 percent, were Vietnam to reach an Agreement",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Notice lists January 5 written comments and hearing requests and January 25 hearings.",
+        "source_url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Vietnam%20FRN%20Final%20Signed.pdf",
+        "supporting_excerpt": "January 5, 2027 ... requests to appear ... January 5, 2027 ... written comments ... January 25, 2027 ... public hearings",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Commercial amounts and aircraft/services/nuclear plans are attributed to Trump, not authenticated contracts.",
+        "source_url": "https://www.youtube.com/watch?v=DvbFj4tmyPU",
+        "supporting_excerpt": "[3:07] agreements to purchase over 2.6 billion dollars ... [3:16] more than 20 Boeing 777s ... service engines ... [3:34] cooperate on the export of civil nuclear energy technology ... small modular reactors",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Leaders express expectations of balanced trade; no proven deficit outcome is established.",
+        "source_url": "https://www.youtube.com/watch?v=DvbFj4tmyPU",
+        "supporting_excerpt": "[1:37] a large trade deficit ... essentially be soon eradicating ... [6:26] trade deficit will no longer be a major issue ... balanced in the near future",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Market access, contracts, shipments and fiscal exposure require separate accountability; declaration does not establish implementation.",
+        "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+        "supporting_excerpt": "will now begin their respective necessary internal processes to prepare the ART for signature and entry into force.",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}

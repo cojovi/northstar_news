@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/politics/house-stock-ban-what-happens-to-shares": {
+  "/business/us-vietnam-trade-signing-tariff-implementation": {
     "type": "article",
-    "title": "The House Passed a Stock Ban. What Happens to the Shares?",
-    "description": "A bipartisan vote targets new purchases by top officials. The harder test is what happens to the financial interests they already own.",
-    "url": "https://thenorthstarledger.com/politics/house-stock-ban-what-happens-to-shares",
+    "title": "Trump and Vietnam Signed a Trade Statement. The Tariff Clock Is Another Matter.",
+    "description": "The December 14 declaration marks substantial conclusion of negotiations, not entry into force. Exporters need the final rules, not just the ceremony.",
+    "url": "https://thenorthstarledger.com/business/us-vietnam-trade-signing-tariff-implementation",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/vietnam": {
+    "type": "tag",
+    "title": "Vietnam archive",
+    "description": "Articles tagged Vietnam. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/vietnam",
+    "indexable": false
+  },
+  "/tag/trade%20policy": {
+    "type": "tag",
+    "title": "trade policy archive",
+    "description": "Articles tagged trade policy. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/trade%20policy",
+    "indexable": false
+  },
+  "/tag/tariffs": {
+    "type": "tag",
+    "title": "Tariffs archive",
+    "description": "Articles tagged Tariffs. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/tariffs",
+    "indexable": false
+  },
+  "/tag/american%20exports": {
+    "type": "tag",
+    "title": "American exports archive",
+    "description": "Articles tagged American exports. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/american%20exports",
+    "indexable": false
+  },
+  "/politics/house-stock-ban-what-happens-to-shares": {
+    "type": "article",
+    "title": "The House Passed a Stock Ban. What Happens to the Shares?",
+    "description": "A bipartisan vote targets new purchases by top officials. The harder test is what happens to the financial interests they already own.",
+    "url": "https://thenorthstarledger.com/politics/house-stock-ban-what-happens-to-shares",
     "indexable": true
   },
   "/tag/congress": {
@@ -3581,13 +3616,6 @@
     "title": "Trade War archive",
     "description": "Articles tagged Trade War. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/trade%20war",
-    "indexable": false
-  },
-  "/tag/tariffs": {
-    "type": "tag",
-    "title": "Tariffs archive",
-    "description": "Articles tagged Tariffs. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/tariffs",
     "indexable": false
   },
   "/tag/geopolitics": {
