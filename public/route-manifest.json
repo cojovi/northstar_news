@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/business/us-vietnam-trade-signing-tariff-implementation": {
+  "/health/khondaya-severe-sjogren-approval-evidence": {
     "type": "article",
-    "title": "Trump and Vietnam Signed a Trade Statement. The Tariff Clock Is Another Matter.",
-    "description": "The December 14 declaration marks substantial conclusion of negotiations, not entry into force. Exporters need the final rules, not just the ceremony.",
-    "url": "https://thenorthstarledger.com/business/us-vietnam-trade-signing-tariff-implementation",
+    "title": "A First for Severe Sjogren Disease. What Khondaya Actually Proved.",
+    "description": "The FDA approval opens a targeted treatment path for severe systemic disease. Symptom relief, safety and access still need separate answers.",
+    "url": "https://thenorthstarledger.com/health/khondaya-severe-sjogren-approval-evidence",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/sjogren%20disease": {
+    "type": "tag",
+    "title": "Sjogren disease archive",
+    "description": "Articles tagged Sjogren disease. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/sjogren%20disease",
+    "indexable": false
+  },
+  "/tag/fda": {
+    "type": "tag",
+    "title": "FDA archive",
+    "description": "Articles tagged FDA. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/fda",
+    "indexable": false
+  },
+  "/tag/autoimmune%20disease": {
+    "type": "tag",
+    "title": "autoimmune disease archive",
+    "description": "Articles tagged autoimmune disease. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/autoimmune%20disease",
+    "indexable": false
+  },
+  "/tag/drug%20approvals": {
+    "type": "tag",
+    "title": "drug approvals archive",
+    "description": "Articles tagged drug approvals. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/drug%20approvals",
+    "indexable": false
+  },
+  "/business/us-vietnam-trade-signing-tariff-implementation": {
+    "type": "article",
+    "title": "Trump and Vietnam Signed a Trade Statement. The Tariff Clock Is Another Matter.",
+    "description": "The December 14 declaration marks substantial conclusion of negotiations, not entry into force. Exporters need the final rules, not just the ceremony.",
+    "url": "https://thenorthstarledger.com/business/us-vietnam-trade-signing-tariff-implementation",
     "indexable": true
   },
   "/tag/vietnam": {

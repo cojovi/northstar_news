@@ -639,5 +639,23 @@
     "title": "Trump and Vietnam Signed a Trade Statement. The Tariff Clock Is Another Matter.",
     "completed_full_factcheck": false,
     "action": "Published sourced analysis with the registered Organization desk byline. Separates signed declaration from final ART implementation and commercial announcements from realized exports; no human review or verified current tariff schedule claimed. Newly generated conceptual hero is explicitly credited."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-12-17T18:53:30.414839+00:00",
+    "summary": "AI-assisted documentary review of the FDA approval announcement and its displayed December 15, 2026 date, Novartis approval and October 2025 trial summaries, Optometry Times reporting and CCJM conference coverage. Checked severe adult indication, mechanism, administration, disease-activity versus symptom endpoints, distinct overall and severe-subgroup estimates, safety, source relationships and approval versus access.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, medical advice or original reporting. Evidence cutoff: 2026-12-17T18:53:30.414839+00:00. No independent patient-level reanalysis, complete prescribing-information authentication, pricing, insurance coverage or guaranteed access established. Manufacturer summaries are commercial sources; CCJM recaps the same trials and discloses presenter Novartis relationships. Optometry Times is separate editorial coverage, not independent trial replication. No universal dryness benefit, cure, organ-damage reversal or cancer-risk reduction established. Generated consultation hero is conceptual, not a real patient or trial scene.",
+    "sources": [
+      "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+      "https://www.optometrytimes.com/view/fda-approves-ianalumab-bdux-khondaya-as-first-treatment-for-severe-sj-gren-disease",
+      "https://www.ccjm.org/page/acr-2025/Ianalumab-sjogrens",
+      "https://www.novartis.com/us-en/news/media-releases/novartis-ianalumab-first-drug-reduce-disease-activity-and-patient-burden-sjogrens-disease-phase-iii-trials"
+    ],
+    "slug": "khondaya-severe-sjogren-approval-evidence",
+    "path": "/health/khondaya-severe-sjogren-approval-evidence",
+    "title": "A First for Severe Sjogren Disease. What Khondaya Actually Proved.",
+    "completed_full_factcheck": false,
+    "action": "Published analysis under the registered Organization desk byline; no human review claimed. Distinct endpoints and source relationships preserved; generated conceptual hero explicitly credited."
   }
 ]

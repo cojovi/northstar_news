@@ -1,0 +1,94 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-17T18:53:30.414839+00:00",
+    "summary": "AI-assisted documentary review of the FDA approval announcement and its displayed December 15, 2026 date, Novartis approval and October 2025 trial summaries, Optometry Times reporting and CCJM conference coverage. Checked severe adult indication, mechanism, administration, disease-activity versus symptom endpoints, distinct overall and severe-subgroup estimates, safety, source relationships and approval versus access.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, medical advice or original reporting. Evidence cutoff: 2026-12-17T18:53:30.414839+00:00. No independent patient-level reanalysis, complete prescribing-information authentication, pricing, insurance coverage or guaranteed access established. Manufacturer summaries are commercial sources; CCJM recaps the same trials and discloses presenter Novartis relationships. Optometry Times is separate editorial coverage, not independent trial replication. No universal dryness benefit, cure, organ-damage reversal or cancer-risk reduction established. Generated consultation hero is conceptual, not a real patient or trial scene.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#khondaya-severe-sjogren-approval-evidence",
+    "sources": [
+      "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+      "https://www.optometrytimes.com/view/fda-approves-ianalumab-bdux-khondaya-as-first-treatment-for-severe-sj-gren-disease",
+      "https://www.ccjm.org/page/acr-2025/Ianalumab-sjogrens",
+      "https://www.novartis.com/us-en/news/media-releases/novartis-ianalumab-first-drug-reduce-disease-activity-and-patient-burden-sjogrens-disease-phase-iii-trials"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "92e5057a9ed6478b6c1b87d97699b60af518d0f5ff0f808c8468ef40e07b204a",
+    "claim_ledger": [
+      {
+        "claim": "FDA approved Khondaya for adults with severe Sjogren disease; four-week subcutaneous administration.",
+        "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+        "supporting_excerpt": "first treatment of its kind in the U.S. for adults with severe Sj\u00f6gren\u2019s disease; injection under the skin once every 4 weeks.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Severe disease may involve joints, lungs, kidneys and nervous system; no reversal or cancer prevention inferred.",
+        "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+        "supporting_excerpt": "In severe cases, the disease can also damage the joints, lungs, kidneys, and nervous system, and it raises the risk of certain cancers.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Disease-activity effectiveness assessed in two moderate-to-severe trials at 48 weeks.",
+        "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+        "supporting_excerpt": "two clinical trials ... enrolling adults with moderate to severe ... outcomes assessed at 48 weeks.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Pooled overall mean ESSDAI drops 6.5 versus 5.3; not severe subgroup statistic.",
+        "source_url": "https://www.ccjm.org/page/acr-2025/Ianalumab-sjogrens",
+        "supporting_excerpt": "At week 48, the mean ESSDAI score had dropped by 6.5 points ... vs 5.3 points with placebo",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Severe subgroup baseline ESSDAI greater than 13 had -2.8 placebo-adjusted change with CI -4.8,-0.8.",
+        "source_url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+        "supporting_excerpt": "In the pooled NEPTUNUS subgroup with baseline ESSDAI >13 ... -2.8 points (95% CI: -4.8, -0.8) compared to placebo.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Patient-reported secondary outcomes not statistically significant, distinct from global assessments.",
+        "source_url": "https://www.novartis.com/us-en/news/media-releases/novartis-ianalumab-first-drug-reduce-disease-activity-and-patient-burden-sjogrens-disease-phase-iii-trials",
+        "supporting_excerpt": "The pooled and individual patient-reported secondary outcomes did not reach statistical significance",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "No ocular endpoint or universal dry-eye benefit established in cited summaries.",
+        "source_url": "https://www.optometrytimes.com/view/fda-approves-ianalumab-bdux-khondaya-as-first-treatment-for-severe-sj-gren-disease",
+        "supporting_excerpt": "do not report ocular surface end points such as tear production or corneal staining.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Adverse reactions include injection reactions, low white cells and infection risk.",
+        "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+        "supporting_excerpt": "lower-than-normal levels of certain white blood cells and increased risk of infection.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Neutropenia included in manufacturer adverse-event account.",
+        "source_url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+        "supporting_excerpt": "most common adverse events include local injection-site reactions, systemic injection-related reactions, and neutropenia.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "CCJM presenter Novartis ties; recap is not separate trial replication.",
+        "source_url": "https://www.ccjm.org/page/acr-2025/Ianalumab-sjogrens",
+        "supporting_excerpt": "Thomas Grader-Beck, MD, reported disclosures related to Novartis (advisor or review panel member; consultant).",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "BAFF-R blockade and B-cell depletion are manufacturer-described mechanism.",
+        "source_url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease",
+        "supporting_excerpt": "depleting B cells and simultaneously blocking BAFF receptor signaling to inhibit their activation and survival",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Approval does not itself guarantee coverage or affordability; access discussion is analysis.",
+        "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+        "supporting_excerpt": "The FDA granted approval of Khondaya to Novartis Pharmaceuticals Corporation.",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}
