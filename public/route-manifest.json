@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/health/khondaya-severe-sjogren-approval-evidence": {
+  "/tech/tiktok-eu-fine-addictive-design-remedy-accountability": {
     "type": "article",
-    "title": "A First for Severe Sjogren Disease. What Khondaya Actually Proved.",
-    "description": "The FDA approval opens a targeted treatment path for severe systemic disease. Symptom relief, safety and access still need separate answers.",
-    "url": "https://thenorthstarledger.com/health/khondaya-severe-sjogren-approval-evidence",
+    "title": "TikTok's EUR1.91 Billion EU Fine Is Only the Start. What Changes in the App?",
+    "description": "Brussels wants more than a penalty payment. Its demanded redesign raises tests of user control, evidence and regulatory accountability.",
+    "url": "https://thenorthstarledger.com/tech/tiktok-eu-fine-addictive-design-remedy-accountability",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,48 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/tiktok": {
+    "type": "tag",
+    "title": "TikTok archive",
+    "description": "Articles tagged TikTok. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/tiktok",
+    "indexable": false
+  },
+  "/tag/digital%20services%20act": {
+    "type": "tag",
+    "title": "Digital Services Act archive",
+    "description": "Articles tagged Digital Services Act. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/digital%20services%20act",
+    "indexable": false
+  },
+  "/tag/eu%20regulation": {
+    "type": "tag",
+    "title": "EU regulation archive",
+    "description": "Articles tagged EU regulation. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/eu%20regulation",
+    "indexable": false
+  },
+  "/tag/product%20design": {
+    "type": "tag",
+    "title": "Product design archive",
+    "description": "Articles tagged Product design. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/product%20design",
+    "indexable": false
+  },
+  "/tag/online%20safety": {
+    "type": "tag",
+    "title": "Online safety archive",
+    "description": "Articles tagged Online safety. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/online%20safety",
+    "indexable": false
+  },
+  "/health/khondaya-severe-sjogren-approval-evidence": {
+    "type": "article",
+    "title": "A First for Severe Sjogren Disease. What Khondaya Actually Proved.",
+    "description": "The FDA approval opens a targeted treatment path for severe systemic disease. Symptom relief, safety and access still need separate answers.",
+    "url": "https://thenorthstarledger.com/health/khondaya-severe-sjogren-approval-evidence",
     "indexable": true
   },
   "/tag/sjogren%20disease": {

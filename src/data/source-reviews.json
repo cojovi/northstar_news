@@ -657,5 +657,21 @@
     "title": "A First for Severe Sjogren Disease. What Khondaya Actually Proved.",
     "completed_full_factcheck": false,
     "action": "Published analysis under the registered Organization desk byline; no human review claimed. Distinct endpoints and source relationships preserved; generated conceptual hero explicitly credited."
+  },
+  {
+    "slug": "tiktok-eu-fine-addictive-design-remedy-accountability",
+    "path": "/tech/tiktok-eu-fine-addictive-design-remedy-accountability",
+    "title": "TikTok's EUR1.91 Billion EU Fine Is Only the Start. What Changes in the App?",
+    "status": "partial",
+    "reviewed_at": "2026-12-20T07:17:55.022845+00:00",
+    "summary": "AI-assisted documentary review of the European Commission December 17, 2026 announcement, TikTok response and December 18 Hindu corroboration. Checked fine, design findings, Articles 34 and 35, action-plan deadline, disputed positions and distinctions between risk, association and individual causation.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check or original reporting. Evidence cutoff: 2026-12-20T07:17:55.022845+00:00. Full noncompliance decision and underlying evidence base not publicly available in the reviewed record; usage-study methods and individual medical causation not independently verified. Commission and TikTok are parties to the dispute; Hindu coverage corroborates the announcement, not scientific findings. No appeal outcome, stay, final implementation schedule or worldwide rollout established. Hero is AI-generated conceptual imagery, not documentary evidence.",
+    "sources": [
+      "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+      "https://newsroom.tiktok.com/en-eu/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations",
+      "https://www.thehindu.com/business/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece"
+    ],
+    "completed_full_factcheck": false,
+    "action": "Published attributed analysis; no finding of individual medical causation or court outcome."
   }
 ]

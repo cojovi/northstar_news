@@ -1,0 +1,116 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-20T07:17:55.022845+00:00",
+    "summary": "AI-assisted documentary review of the European Commission December 17, 2026 announcement, TikTok response and December 18 Hindu corroboration. Checked fine, design findings, Articles 34 and 35, action-plan deadline, disputed positions and distinctions between risk, association and individual causation.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check or original reporting. Evidence cutoff: 2026-12-20T07:17:55.022845+00:00. Full noncompliance decision and underlying evidence base not publicly available in the reviewed record; usage-study methods and individual medical causation not independently verified. Commission and TikTok are parties to the dispute; Hindu coverage corroborates the announcement, not scientific findings. No appeal outcome, stay, final implementation schedule or worldwide rollout established. Hero is AI-generated conceptual imagery, not documentary evidence.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#tiktok-eu-fine-addictive-design-remedy-accountability",
+    "sources": [
+      "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+      "https://newsroom.tiktok.com/en-eu/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations",
+      "https://www.thehindu.com/business/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "305f23c7977379c5fb4ad30e9650b550ac9ab3bcd02637e2a0137d2bd37c0c89",
+    "claim_ledger": [
+      {
+        "claim": "Commission announced a EUR1.91bn fine on December 17, 2026.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "Today, the Commission fined TikTok €1.91 billion for breaching the Digital Services Act",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Infinite scroll, autoplay, short videos and personalized feeds are named design features.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "infinite scroll, autoplay, short videos and highly personalised feeds reinforce the excessive and compulsive use",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Findings concern risk assessment and mitigation; action plan addresses Articles 34 and 35.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "The plan must set out measures to remedy the infringements of Articles 34 and 35 of the DSA.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Remedy includes disabling infinite scroll, effective breaks and preventing minors nighttime use.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "disabling key addictive features such as infinite scroll, implementing effective ‘screen time breaks', and preventing minors from using the service at night.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Action plan due end of May 2027; periodic penalties possible, not a full implementation date.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "until the end of May 2027 to submit an action plan to the Commission",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Usage percentages attributed to Commission, not independent causal proof.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "15% of minors spend more than four hours a day on the platform.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Commission cites studies indicating 29% of minors aged 13 to 17 exceed intended time.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "29% of minors aged 13 to 17 spend far more time on TikTok than they intend",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Public release describes associations, not individual causation.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "Addiction-like use has also been associated with loneliness, lower self-esteem and symptoms of anxiety and depression.",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Full decision and evidence base await publication after confidentiality assessment.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "The Commission will publish the non-compliance decision, including the evidence base for the decision in due time.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "TikTok disagrees, intends appeal, disputes use of time as harm metric.",
+        "source_url": "https://newsroom.tiktok.com/en-eu/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations",
+        "supporting_excerpt": "the Commission decided to view time spent on our platform as if it were a direct measure of harm",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "TikTok alleges political decision and disregard of proposals; no adjudicated defect asserted.",
+        "source_url": "https://newsroom.tiktok.com/en-eu/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations",
+        "supporting_excerpt": "issue a decision based on political reasons rather than objective evidence",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "An announced appeal establishes no stay or outcome, and EU remedy establishes no global rollout.",
+        "source_url": "https://newsroom.tiktok.com/en-eu/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations",
+        "supporting_excerpt": "will appeal it before the EU courts",
+        "attribution": "uncertain"
+      },
+      {
+        "claim": "Broad proceedings February 19 2024 and preliminary findings February 6 2026; other issues distinct.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "on 6 February 2026, the Commission issued",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "ECAT team involvement not independent replication.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "scientists were fully embedded in the DSA case team",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Hindu separately reports fine and design changes, not scientific replication.",
+        "source_url": "https://www.thehindu.com/business/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece",
+        "supporting_excerpt": "Thursday (December 17, 2026) imposed a record fine of €1.91 billion",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Proposed effectiveness, privacy and accountability tests are analysis, not announced metrics.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "supporting_excerpt": "reasonable, proportionate and effective measures to mitigate the risks",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}
