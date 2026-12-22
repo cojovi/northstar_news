@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/tech/tiktok-eu-fine-addictive-design-remedy-accountability": {
+  "/business/december-consumer-confidence-household-income-jobs": {
     "type": "article",
-    "title": "TikTok's EUR1.91 Billion EU Fine Is Only the Start. What Changes in the App?",
-    "description": "Brussels wants more than a penalty payment. Its demanded redesign raises tests of user control, evidence and regulatory accountability.",
-    "url": "https://thenorthstarledger.com/tech/tiktok-eu-fine-addictive-design-remedy-accountability",
+    "title": "Consumer Confidence Just Turned. What Is the Kitchen Table Seeing?",
+    "description": "The December 22 survey raises a sharper question than whether Americans feel gloomy: what happens when job worries and paycheck expectations diverge?",
+    "url": "https://thenorthstarledger.com/business/december-consumer-confidence-household-income-jobs",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/consumer%20confidence": {
+    "type": "tag",
+    "title": "consumer confidence archive",
+    "description": "Articles tagged consumer confidence. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/consumer%20confidence",
+    "indexable": false
+  },
+  "/tag/household%20finances": {
+    "type": "tag",
+    "title": "household finances archive",
+    "description": "Articles tagged household finances. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/household%20finances",
+    "indexable": false
+  },
+  "/tag/jobs": {
+    "type": "tag",
+    "title": "jobs archive",
+    "description": "Articles tagged jobs. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/jobs",
+    "indexable": false
+  },
+  "/tag/economy": {
+    "type": "tag",
+    "title": "economy archive",
+    "description": "Articles tagged economy. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/economy",
+    "indexable": false
+  },
+  "/tech/tiktok-eu-fine-addictive-design-remedy-accountability": {
+    "type": "article",
+    "title": "TikTok's EUR1.91 Billion EU Fine Is Only the Start. What Changes in the App?",
+    "description": "Brussels wants more than a penalty payment. Its demanded redesign raises tests of user control, evidence and regulatory accountability.",
+    "url": "https://thenorthstarledger.com/tech/tiktok-eu-fine-addictive-design-remedy-accountability",
     "indexable": true
   },
   "/tag/tiktok": {
@@ -3856,13 +3891,6 @@
     "url": "https://thenorthstarledger.com/tag/trade",
     "indexable": false
   },
-  "/tag/economy": {
-    "type": "tag",
-    "title": "economy archive",
-    "description": "Articles tagged economy. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/economy",
-    "indexable": false
-  },
   "/travel/adventure-travel-outfitters-prioritize-safety-and-sustainability": {
     "type": "article",
     "title": "Withdrawn: Adventure Travel Outfitters Prioritize Safety and Sustainability",
@@ -4078,13 +4106,6 @@
     "title": "manufacturing archive",
     "description": "Articles tagged manufacturing. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/manufacturing",
-    "indexable": false
-  },
-  "/tag/jobs": {
-    "type": "tag",
-    "title": "jobs archive",
-    "description": "Articles tagged jobs. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/jobs",
     "indexable": false
   },
   "/health/rural-healthcare-access-improved-through-mobile-clinic-networks": {

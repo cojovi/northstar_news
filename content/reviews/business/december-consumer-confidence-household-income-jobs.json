@@ -1,0 +1,87 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-22T19:39:08.848202+00:00",
+    "summary": "AI-assisted documentary review of the Conference Board December 22, 2026 release and independent Reuters reporting by Lucia Mutikani. Checked preliminary December 1-16 survey dates, revised baseline, forecast, component readings, labor differential, income expectations and purchase intentions. Household and business implications are analysis, not observed spending effects.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or independent survey replication. Evidence cutoff: 2026-12-22T19:39:08.848202+00:00. Initial canonical issuer extraction returned the November 24 release; the refreshed query URL returned the dated December 22 release, corroborated by the issuer distribution and Reuters. URL variants and PRNewswire/Yahoo syndication are one issuer source, not independent confirmation. Reuters is separate reporting, not independent measurement of the survey. No respondent-level cross-tabulation, causal decomposition, realized spending change or recession determination established. Preliminary results may be revised. Archival 1989 NCI hero is contextual, not a survey participant or current scene.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#december-consumer-confidence-household-income-jobs",
+    "sources": [
+      "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+      "https://goldsea.com/article_details/us-consumer-confidence-falls-in-december-amid-stock-market-selloff",
+      "https://finance.yahoo.com/economy/articles/us-consumer-confidence-retreated-december-150000829.html",
+      "https://commons.wikimedia.org/wiki/File:Man_grocery_shopping.jpg"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "284c54a5552d3b4c1d642176c073bcadeb18a428452d2181034955d652055025",
+    "claim_ledger": [
+      {
+        "claim": "December preliminary dates and revised headline comparison",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "The Conference Board ***Consumer Confidence Index®*** declined by 10.2 points to 92.2 (1985=100) in December, down from 102.4 in November. The ***Present Situation Index***—based on consumers’ assessment of current business and labor market conditions—fell by 11.4 points to 119.9. The ***Expectations Index***—based on consumers’ short-term outlook for income, business, and labor market conditions—fell by 9.2 points to 73.8. The survey period for this month’s preliminary results was December 1-16.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Attribution of possible causes and gasoline relief",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "“Consumer confidence nearly reversed the upswing seen in November,” said **Fergus McCormick, Senior Economist, Global Indicators, The Conference Board**. “This probably reflected equity market losses, higher interest rates signaled by the Fed, persistent inflation, and perceptions of weakening employment growth. Offsetting these factors were falling gas prices, which likely provided some purchasing power relief. November’s reading was likely affected by optimism following the elections among Democrats and Independents. In December, the headline index adjusted back towards the previous trend, especially among Independents.”",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Business, employment and income net balances",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "In the *Present Situation Index*, net views of **current** **business conditions**—the share of respondents saying conditions are “good” versus “bad”—slipped by 3.0 percentage points to +2.1%. Perceptions of **current** **employment conditions** were less favorable but remained in positive territory, with the labor market differential—the share of consumers saying jobs are “plentiful” minus the share saying jobs are “hard to get”—falling by 6.3 ppts to +5.9%.\n\nIn the *Expectations Index*, net expectations for **business conditions** fell back into negative territory, dipping by 4.7 ppts to –2.2%. Net expectations for the **labor market** were notably less optimistic, decreasing by 7.1 ppts to –9.1%. Net expectations for **household income** held steady at +6.2%.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Political comparisons",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "On a six-month moving average basis, only those aged 55 and over recorded an increase in confidence. Confidence was largely unchanged across **household** **incomes,** though households with a reported income of $125,000 or more saw a slight improvement. Confidence fell across all **political** **affiliations,** though the decline was sharpest among Independents and Republicans remained the most confident overall.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Family finance and separate recession questions",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "Consumers were slightly less optimistic about their **Family’s *Current* Financial Situation** in December. Views of their **Family’s *Future* Financial Situation** over the next six months improved somewhat. Asked to assess the likelihood of a **US recession over the next 12 months**, the share of consumers citing “somewhat likely” as an answer advanced, while those saying “very likely” or “already in one” decreased. (These measures are not included in calculating the Consumer Confidence Index®).",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Inflation expectations versus measured inflation",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "Consumers’ average **12-month inflation expectations** declined for a third consecutive month in December but remained elevated at 5.4%. Consumers expected even higher **interest rates** over the next 12 months. More consumers expected **stock prices** to increase rather than decrease over the next year. However, the differential shrunk, potentially a response to the market downturn in the first half of December.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Durable and services purchasing intentions",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "Regarding purchasing plans, consumers are contemplating buying slightly fewer durable goods. Plans to purchase **autos** and **homes** decreased in December, both on a month-over-month and a six-month moving average basis. Planned spending on other **durable goods** softened across the board.\n\nExpected **spending on services** over the next six months increased slightly. The top areas for planned spending on services remained *restaurants, bars, take-out*; *streaming, internet, mobile services*; *utilities*; *health care*; and *beauty, personal care*. However, anticipated spending on restaurants, bars, and take-out has eased over the last year while plans for necessities like utilities and health care have increased. Meanwhile, planned spending over the next six months increased for some inexpensive luxuries—including streaming services and beauty and personal care.\n\n**Vacation** plans pulled back in December, with 40.3% of consumers considering a vacation in the next six months, down from 45.0% in November. Compared to November, more consumers planned visits to foreign countries but fewer planned domestic vacations.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Vacation plans",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "**Vacation** plans pulled back in December, with 40.3% of consumers considering a vacation in the next six months, down from 45.0% in November. Compared to November, more consumers planned visits to foreign countries but fewer planned domestic vacations.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Current jobs and income underlying shares",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "**Present Situation**\n\nConsumers’ views of **current business conditions** were less positive in December:\n\n* 19.3% of consumers said business conditions were “good,” down from 22.0% in November.\n* 17.2% said business conditions were “bad,” up from 16.9%.\n\nConsumers’ views of the **labor market** also worsened in December:\n\n* 26.3% of consumers said jobs were “plentiful,” down from 30.1% in November.\n* 20.4% of consumers said jobs were “hard to get,” up from 17.9%.\n\n**Expectations Six Months Hence**\n\nConsumers were less hopeful about ***future*** **business conditions** in December:\n\n* 16.8% of consumers expected business conditions to improve, down from 19.3% in November.\n* 19.0% expected business conditions to worsen, up from 16.8%.\n\nConsumers were notably more negative about the **labor market** ***outlook*** in December:\n\n* 14.9% of consumers expected more jobs to be available, down from 17.6% in November.\n* 24.0% expected fewer jobs, up from 19.6%.\n\nConsumers’ assessments of their **income *prospects*** held steady in December:\n\n* 18.9% of consumers expected their income to increase, up slightly from 18.6% in November.\n* 12.7% expected their income to decline, also up slightly from 12.4%.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Reuters reports revised November 102.4, originally 103.3, and December economist forecast 102.0.",
+        "source_url": "https://goldsea.com/article_details/us-consumer-confidence-falls-in-december-amid-stock-market-selloff",
+        "supporting_excerpt": "The Conference Board said its consumer confidence index dropped to 92.2 this month from a downwardly revised 102.4 in November. Economists polled by Reuters had forecast the index easing to 102.0 from a previously reported 103.3 in November.",
+        "attribution": "independent-finding"
+      },
+      {
+        "claim": "Caution, possible buffers and selective purchasing are analytical interpretations; survey intentions do not establish realized behavior, causality or recession.",
+        "source_url": "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+        "supporting_excerpt": "Expectations for household income held steady, and respondents expected their families’ financial situation would improve.",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}

@@ -673,5 +673,22 @@
     ],
     "completed_full_factcheck": false,
     "action": "Published attributed analysis; no finding of individual medical causation or court outcome."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-12-22T19:39:08.848202+00:00",
+    "summary": "AI-assisted documentary review of the Conference Board December 22, 2026 release and independent Reuters reporting by Lucia Mutikani. Checked preliminary December 1-16 survey dates, revised baseline, forecast, component readings, labor differential, income expectations and purchase intentions. Household and business implications are analysis, not observed spending effects.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, original reporting or independent survey replication. Evidence cutoff: 2026-12-22T19:39:08.848202+00:00. Initial canonical issuer extraction returned the November 24 release; the refreshed query URL returned the dated December 22 release, corroborated by the issuer distribution and Reuters. URL variants and PRNewswire/Yahoo syndication are one issuer source, not independent confirmation. Reuters is separate reporting, not independent measurement of the survey. No respondent-level cross-tabulation, causal decomposition, realized spending change or recession determination established. Preliminary results may be revised. Archival 1989 NCI hero is contextual, not a survey participant or current scene.",
+    "sources": [
+      "https://www.conference-board.org/topics/consumer-confidence?run=20261222",
+      "https://goldsea.com/article_details/us-consumer-confidence-falls-in-december-amid-stock-market-selloff",
+      "https://finance.yahoo.com/economy/articles/us-consumer-confidence-retreated-december-150000829.html",
+      "https://commons.wikimedia.org/wiki/File:Man_grocery_shopping.jpg"
+    ],
+    "slug": "december-consumer-confidence-household-income-jobs",
+    "path": "/business/december-consumer-confidence-household-income-jobs",
+    "title": "Consumer Confidence Just Turned. What Is the Kitchen Table Seeing?",
+    "completed_full_factcheck": false,
+    "action": "Published sourced analysis under the registered Organization desk byline; no human review, causal finding, spending measurement or recession diagnosis claimed. Licensed archival image is explicitly credited."
   }
 ]
