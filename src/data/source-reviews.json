@@ -690,5 +690,22 @@
     "title": "Consumer Confidence Just Turned. What Is the Kitchen Table Seeing?",
     "completed_full_factcheck": false,
     "action": "Published sourced analysis under the registered Organization desk byline; no human review, causal finding, spending measurement or recession diagnosis claimed. Licensed archival image is explicitly credited."
+  },
+  {
+    "status": "partial",
+    "reviewed_at": "2026-12-25T08:00:06.213884+00:00",
+    "summary": "AI-assisted documentary review of all 25 pages of MLB's December 23, 2026 response to Congress, The Big Lead reporting via Yahoo and the accessible Field Level Media excerpt via SRN News. Checked the page 20 operating-loss assertion and qualifications, financial definitions, competitive-balance framing and proposed rather than agreed labor terms.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, an audit or original reporting. Evidence cutoff: 2026-12-25T08:00:06.213884+00:00. MLB is a bargaining participant; its underlying accounts, loss amounts and club-by-club reconciliations were not independently verified. Independent reporting corroborates the assertion, not the financial truth of the claimed losses; the SRN extract is abbreviated. Complete MLBPA proposals were not independently obtained or reconciled. No finding of fraud, owner total returns, a uniquely necessary labor remedy or future canceled games. Archival licensed hero is contextual, not a current lockout scene.",
+    "sources": [
+      "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+      "https://sports.yahoo.com/mlb/articles/mlb-lockout-rob-manfred-tells-182535472.html",
+      "https://srnnews.com/commish-to-congress-mlb-operated-at-loss-last-7-seasons",
+      "https://commons.wikimedia.org/wiki/File:Center_field_main_gate_-_Washington_Nationals_Park_-_2013-09-17.jpg"
+    ],
+    "slug": "mlb-congress-loss-claim-financial-evidence",
+    "path": "/sports/mlb-congress-loss-claim-financial-evidence",
+    "title": "MLB Put Its Loss Claim Before Congress. What Is Inside the Numbers?",
+    "completed_full_factcheck": false,
+    "action": "Published attributed financial and labor analysis under the registered Organization desk byline; no independent audit or human review claimed. Licensed archival photo credited separately."
   }
 ]

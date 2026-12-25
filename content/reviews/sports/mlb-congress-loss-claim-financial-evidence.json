@@ -1,0 +1,75 @@
+{
+  "evidence": {
+    "status": "partial",
+    "reviewed_at": "2026-12-25T08:00:06.213884+00:00",
+    "summary": "AI-assisted documentary review of all 25 pages of MLB's December 23, 2026 response to Congress, The Big Lead reporting via Yahoo and the accessible Field Level Media excerpt via SRN News. Checked the page 20 operating-loss assertion and qualifications, financial definitions, competitive-balance framing and proposed rather than agreed labor terms.",
+    "limits": "Partial AI-assisted documentary review, not human review, a full fact-check, an audit or original reporting. Evidence cutoff: 2026-12-25T08:00:06.213884+00:00. MLB is a bargaining participant; its underlying accounts, loss amounts and club-by-club reconciliations were not independently verified. Independent reporting corroborates the assertion, not the financial truth of the claimed losses; the SRN extract is abbreviated. Complete MLBPA proposals were not independently obtained or reconciled. No finding of fraud, owner total returns, a uniquely necessary labor remedy or future canceled games. Archival licensed hero is contextual, not a current lockout scene.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#mlb-congress-loss-claim-financial-evidence",
+    "sources": [
+      "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+      "https://sports.yahoo.com/mlb/articles/mlb-lockout-rob-manfred-tells-182535472.html",
+      "https://srnnews.com/commish-to-congress-mlb-operated-at-loss-last-7-seasons",
+      "https://commons.wikimedia.org/wiki/File:Center_field_main_gate_-_Washington_Nationals_Park_-_2013-09-17.jpg"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "9a891754635c42b11661ea3bda53674b887ae8d99ea9589f7fa5e6bef95b826d",
+    "claim_ledger": [
+      {
+        "claim": "Manfred asserted aggregate operating losses for seven seasons while recognizing profitable clubs.",
+        "source_url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+        "supporting_excerpt": "In response to your inquiry, the league has operated at a loss for the last seven seasons. To be sure, each year some Clubs are profitable while others are not",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "MLB says it has not relied on operating results to justify proposals.",
+        "source_url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+        "supporting_excerpt": "the league has not relied on its less than positive operating results to justify its proposals at the collective bargaining table or publicly.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The letter is a participant statement rather than an independent audit.",
+        "source_url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+        "supporting_excerpt": "we will provide you with our detailed views on the issues in this round of bargaining with the MLBPA",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "MLB explicitly uses a non-results-based definition of competitive balance.",
+        "source_url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+        "supporting_excerpt": "Importantly, our view of competitive balance is not results-based.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "MLB proposes a system starting in 2028 and a 50% share of defined Baseball Revenue.",
+        "source_url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+        "supporting_excerpt": "MLB proposed a salary cap/salary floor system in which the players would receive 50% of \u201cBaseball Revenue,\u201d ... Under MLB\u2019s proposal, the new system would take effect in the 2028 season.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The current FIQ measure and proposed Baseball Revenue measure must not be assumed identical.",
+        "source_url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+        "supporting_excerpt": "Financial Information Questionnaire Revenue ... Baseball Revenue ... defined comparably to the collectively bargained \u201cBasketball Related Income\u201d",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Independent coverage reports the assertion and union opposition, rather than independently auditing losses.",
+        "source_url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-rob-manfred-tells-182535472.html",
+        "supporting_excerpt": "The MLB Players' Association has steadfastly refused to accept any deal that includes a hard salary cap.",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The wire report dates the new congressional response to December 23.",
+        "source_url": "https://srnnews.com/commish-to-congress-mlb-operated-at-loss-last-7-seasons",
+        "supporting_excerpt": "By Field Level Media Dec 23 ... said in a 25-page letter to Congress on Wednesday",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Operating losses do not establish total owner returns or prove a cap uniquely necessary.",
+        "source_url": "https://img.mlbstatic.com/mlb-images/image/upload/mlb/tzk4ibcrkgpjzibpaidm.pdf",
+        "supporting_excerpt": "expenses in the industry exceed revenue resulting in an overall loss on operations",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}

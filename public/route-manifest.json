@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/business/december-consumer-confidence-household-income-jobs": {
+  "/sports/mlb-congress-loss-claim-financial-evidence": {
     "type": "article",
-    "title": "Consumer Confidence Just Turned. What Is the Kitchen Table Seeing?",
-    "description": "The December 22 survey raises a sharper question than whether Americans feel gloomy: what happens when job worries and paycheck expectations diverge?",
-    "url": "https://thenorthstarledger.com/business/december-consumer-confidence-household-income-jobs",
+    "title": "MLB Put Its Loss Claim Before Congress. What Is Inside the Numbers?",
+    "description": "Manfred's December 23 response makes a striking financial assertion. The evidence calls for a closer reading.",
+    "url": "https://thenorthstarledger.com/sports/mlb-congress-loss-claim-financial-evidence",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/mlb": {
+    "type": "tag",
+    "title": "MLB archive",
+    "description": "Articles tagged MLB. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/mlb",
+    "indexable": false
+  },
+  "/tag/baseball": {
+    "type": "tag",
+    "title": "baseball archive",
+    "description": "Articles tagged baseball. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/baseball",
+    "indexable": false
+  },
+  "/tag/labor%20negotiations": {
+    "type": "tag",
+    "title": "labor negotiations archive",
+    "description": "Articles tagged labor negotiations. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/labor%20negotiations",
+    "indexable": false
+  },
+  "/tag/sports%20economics": {
+    "type": "tag",
+    "title": "sports economics archive",
+    "description": "Articles tagged sports economics. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/sports%20economics",
+    "indexable": false
+  },
+  "/business/december-consumer-confidence-household-income-jobs": {
+    "type": "article",
+    "title": "Consumer Confidence Just Turned. What Is the Kitchen Table Seeing?",
+    "description": "The December 22 survey raises a sharper question than whether Americans feel gloomy: what happens when job worries and paycheck expectations diverge?",
+    "url": "https://thenorthstarledger.com/business/december-consumer-confidence-household-income-jobs",
     "indexable": true
   },
   "/tag/consumer%20confidence": {
@@ -4722,13 +4757,6 @@
     "title": "minor-league archive",
     "description": "Articles tagged minor-league. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/minor-league",
-    "indexable": false
-  },
-  "/tag/baseball": {
-    "type": "tag",
-    "title": "baseball archive",
-    "description": "Articles tagged baseball. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/baseball",
     "indexable": false
   },
   "/tag/attendance": {
