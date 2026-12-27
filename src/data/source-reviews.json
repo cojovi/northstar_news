@@ -707,5 +707,23 @@
     "title": "MLB Put Its Loss Claim Before Congress. What Is Inside the Numbers?",
     "completed_full_factcheck": false,
     "action": "Published attributed financial and labor analysis under the registered Organization desk byline; no independent audit or human review claimed. Licensed archival photo credited separately."
+  },
+  {
+    "slug": "cuba-military-movements-congress-war-powers-case",
+    "path": "/politics/cuba-military-movements-congress-war-powers-case",
+    "title": "The Military Is Moving Near Cuba. Where Is the Case for War?",
+    "reviewed_at": "2026-12-27T20:21:32.710353+00:00",
+    "status": "partial",
+    "completed_full_factcheck": false,
+    "summary": "Checked the December 25 Cassidy statement, December 27 reporting from NBC, AFP and POLITICO, and the official 2024 U.S. Code text. The article distinguishes military positioning from an attack order and political objections from legal findings.",
+    "limits": "Limited AI-assisted documentary review as of 2026-12-27T20:21:32.710353+00:00. Not a full fact-check, human review, independent flight-data replication, classified intelligence review or legal opinion. AFP and POLITICO are read through identified syndication; those copies are not additional independent sources. The statutory source is the official 2024 edition. No invasion decision, attack order or substantiated immediate weapons threat is established by the reviewed public record.",
+    "sources": [
+      "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+      "https://www.straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action",
+      "https://www.yahoo.com/news/politics/articles/lawmakers-warn-trump-administration-against-231407142.html",
+      "https://x.com/SenBillCassidy/status/2136599473031889039",
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap33.htm"
+    ],
+    "action": "Published sourced analysis with a registered Organization byline. Preserved uncertainty about military orders and threat claims; no claim of human review or a definitive legal ruling."
   }
 ]

@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/sports/mlb-congress-loss-claim-financial-evidence": {
+  "/politics/cuba-military-movements-congress-war-powers-case": {
     "type": "article",
-    "title": "MLB Put Its Loss Claim Before Congress. What Is Inside the Numbers?",
-    "description": "Manfred's December 23 response makes a striking financial assertion. The evidence calls for a closer reading.",
-    "url": "https://thenorthstarledger.com/sports/mlb-congress-loss-claim-financial-evidence",
+    "title": "The Military Is Moving Near Cuba. Where Is the Case for War?",
+    "description": "Ships and aircraft show readiness, not an attack order. The harder question is who must explain the threat, the objective and the exit.",
+    "url": "https://thenorthstarledger.com/politics/cuba-military-movements-congress-war-powers-case",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/cuba": {
+    "type": "tag",
+    "title": "Cuba archive",
+    "description": "Articles tagged Cuba. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/cuba",
+    "indexable": false
+  },
+  "/tag/war%20powers": {
+    "type": "tag",
+    "title": "war powers archive",
+    "description": "Articles tagged war powers. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/war%20powers",
+    "indexable": false
+  },
+  "/tag/congress": {
+    "type": "tag",
+    "title": "congress archive",
+    "description": "Articles tagged congress. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/congress",
+    "indexable": false
+  },
+  "/tag/national%20security": {
+    "type": "tag",
+    "title": "national security archive",
+    "description": "Articles tagged national security. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/national%20security",
+    "indexable": false
+  },
+  "/sports/mlb-congress-loss-claim-financial-evidence": {
+    "type": "article",
+    "title": "MLB Put Its Loss Claim Before Congress. What Is Inside the Numbers?",
+    "description": "Manfred's December 23 response makes a striking financial assertion. The evidence calls for a closer reading.",
+    "url": "https://thenorthstarledger.com/sports/mlb-congress-loss-claim-financial-evidence",
     "indexable": true
   },
   "/tag/mlb": {
@@ -383,13 +418,6 @@
     "description": "A bipartisan vote targets new purchases by top officials. The harder test is what happens to the financial interests they already own.",
     "url": "https://thenorthstarledger.com/politics/house-stock-ban-what-happens-to-shares",
     "indexable": true
-  },
-  "/tag/congress": {
-    "type": "tag",
-    "title": "congress archive",
-    "description": "Articles tagged congress. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/congress",
-    "indexable": false
   },
   "/tag/stock%20trading": {
     "type": "tag",
@@ -641,13 +669,6 @@
     "title": "Corporate Governance archive",
     "description": "Articles tagged Corporate Governance. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/corporate%20governance",
-    "indexable": false
-  },
-  "/tag/national%20security": {
-    "type": "tag",
-    "title": "national security archive",
-    "description": "Articles tagged national security. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/national%20security",
     "indexable": false
   },
   "/politics/federal-contractors-congress-executive-privilege-order": {

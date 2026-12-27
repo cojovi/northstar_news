@@ -1,0 +1,92 @@
+{
+  "affiliated": false,
+  "notice": "",
+  "editorial_notices": false,
+  "evidence": {
+    "status": "partial",
+    "completed_full_factcheck": false,
+    "reviewed_at": "2026-12-27T20:21:32.710353+00:00",
+    "summary": "Checked the December 25 Cassidy statement, December 27 reporting from NBC, AFP and POLITICO, and the official 2024 U.S. Code text. The article distinguishes military positioning from an attack order and political objections from legal findings.",
+    "limits": "Limited AI-assisted documentary review as of 2026-12-27T20:21:32.710353+00:00. Not a full fact-check, human review, independent flight-data replication, classified intelligence review or legal opinion. AFP and POLITICO are read through identified syndication; those copies are not additional independent sources. The statutory source is the official 2024 edition. No invasion decision, attack order or substantiated immediate weapons threat is established by the reviewed public record.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#cuba-military-movements-congress-war-powers-case",
+    "sources": [
+      "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+      "https://www.straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action",
+      "https://www.yahoo.com/news/politics/articles/lawmakers-warn-trump-administration-against-231407142.html",
+      "https://x.com/SenBillCassidy/status/2136599473031889039",
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap33.htm"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "030fed29f58b02f63b8c6eba03f17b47c6402d7b1989f4e577fdea9400b8e099",
+    "claim_ledger": [
+      {
+        "claim": "NBC reports ship video, tanker repositioning and earlier officials saying no operation had been ordered, without establishing every later decision.",
+        "supporting_excerpt": "The officials said no military operation had been ordered, but the exercises were partially meant to signal that the military could move quickly if Trump decides to take action.",
+        "source_url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "NBC attributes a possible decision window to Trump in a Christmas Eve call, not a completed attack decision.",
+        "supporting_excerpt": "We don’t know, but over the next couple of weeks we’ll figure it out",
+        "source_url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "AFP reports at least 22 tankers based on its analysis, not our independent flight analysis.",
+        "supporting_excerpt": "an AFP analysis of flight data on Dec 26 showed at least 22 tanker planes being repositioned to Florida in recent days",
+        "source_url": "https://www.straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Cassidy demanded congressional approval absent an imminent threat and criticized the public case on December 25.",
+        "supporting_excerpt": "A preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States. There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S.",
+        "source_url": "https://x.com/SenBillCassidy/status/2136599473031889039",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The immediate-weapons-threat suggestion is not presented as an established intelligence finding.",
+        "supporting_excerpt": "There is no public evidence that Cuba is producing or possesses weapons that pose an immediate threat to the U.S.",
+        "source_url": "https://www.yahoo.com/news/politics/articles/lawmakers-warn-trump-administration-against-231407142.html",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The War Powers Resolution declares a collective-judgment purpose.",
+        "supporting_excerpt": "the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities",
+        "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap33.htm",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Section 1542 calls for prior consultation in every possible instance and regular consultation afterward.",
+        "supporting_excerpt": "The President in every possible instance shall consult with Congress before introducing United States Armed Forces into hostilities",
+        "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap33.htm",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Section 1543 asks for circumstances, authority, scope and duration in specified situations and includes a training exception in subsection (a)(2).",
+        "supporting_excerpt": "except for deployments which relate solely to supply, replacement, repair, or training of such forces",
+        "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap33.htm",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Schmitt forecast continued sanctions and downplayed the Navy presence; this is attributed judgment, not a guarantee.",
+        "supporting_excerpt": "I think the economic sanctions have been working and that’s probably the course that we’ll remain on",
+        "source_url": "https://www.straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "The article describes crisis alongside sanctions without claiming an independent causal assessment.",
+        "supporting_excerpt": "imposing an effective oil embargo and sanctions that have worsened the island’s already dire economy",
+        "source_url": "https://www.straitstimes.com/world/united-states/us-lawmakers-warn-against-launching-cuba-military-action",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Threat, objective, cost and exit questions are editorial recommendations, not predictions or legal findings.",
+        "supporting_excerpt": "the constitutional and legislative authority under which such introduction took place; and ... the estimated scope and duration of the hostilities or involvement",
+        "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap33.htm",
+        "attribution": "analysis"
+      }
+    ]
+  }
+}
