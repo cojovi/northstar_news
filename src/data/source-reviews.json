@@ -725,5 +725,23 @@
       "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap33.htm"
     ],
     "action": "Published sourced analysis with a registered Organization byline. Preserved uncertainty about military orders and threat claims; no claim of human review or a definitive legal ruling."
+  },
+  {
+    "status": "partial",
+    "completed_full_factcheck": false,
+    "reviewed_at": "2026-12-30T08:42:27.632016+00:00",
+    "summary": "AI-assisted documentary review of the December 29, 2026 Ministry of Justice statement in its recovered Korean HTML, Reuters via Yahoo and VisasNews. Checked attack chronology, provisional service-level record counts, exposed fields, notification and response measures. Distinguished records from unique individuals and policy recommendations from official findings.",
+    "limits": "Partial AI-assisted documentary review as of 2026-12-30T08:42:27.632016+00:00, not human review, a full fact-check, original reporting or independent forensic validation. Reuters and VisasNews report the same ministry disclosure; their publication does not independently verify the logs. No deduplicated person count, affected nationality list, application-date range, attacker identity, attack vector, confirmed misuse, invalidated approvals or mandatory passport replacement established. Practical guidance is general risk management, not individualized travel or legal advice. Archival licensed airport hero is contextual, not evidence of the attacks.",
+    "sources": [
+      "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+      "https://www.yahoo.com/news/world/articles/south-korea-says-398-000-095918356.html",
+      "https://visasnews.com/en/south-korea-nearly-400000-visa-k-eta-and-residency-records-compromised-in-cyberattacks",
+      "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Interior.jpg",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "slug": "korea-immigration-breach-compulsory-data-accountability",
+    "path": "/tech/korea-immigration-breach-compulsory-data-accountability",
+    "title": "Korea Required Their Data. Who Answers When It Leaks?",
+    "action": "Published attributed analysis under the registered Organization desk byline. No human review or independent forensic verification claimed. Unchanged licensed archival airport photograph is credited as contextual."
   }
 ]

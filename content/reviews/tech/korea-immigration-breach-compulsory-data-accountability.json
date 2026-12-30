@@ -1,0 +1,98 @@
+{
+  "affiliated": false,
+  "notice": "",
+  "editorial_notices": false,
+  "evidence": {
+    "status": "partial",
+    "completed_full_factcheck": false,
+    "reviewed_at": "2026-12-30T08:42:27.632016+00:00",
+    "summary": "AI-assisted documentary review of the December 29, 2026 Ministry of Justice statement in its recovered Korean HTML, Reuters via Yahoo and VisasNews. Checked attack chronology, provisional service-level record counts, exposed fields, notification and response measures. Distinguished records from unique individuals and policy recommendations from official findings.",
+    "limits": "Partial AI-assisted documentary review as of 2026-12-30T08:42:27.632016+00:00, not human review, a full fact-check, original reporting or independent forensic validation. Reuters and VisasNews report the same ministry disclosure; their publication does not independently verify the logs. No deduplicated person count, affected nationality list, application-date range, attacker identity, attack vector, confirmed misuse, invalidated approvals or mandatory passport replacement established. Practical guidance is general risk management, not individualized travel or legal advice. Archival licensed airport hero is contextual, not evidence of the attacks.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#korea-immigration-breach-compulsory-data-accountability",
+    "sources": [
+      "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+      "https://www.yahoo.com/news/world/articles/south-korea-says-398-000-095918356.html",
+      "https://visasnews.com/en/south-korea-nearly-400000-visa-k-eta-and-residency-records-compromised-in-cyberattacks",
+      "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Interior.jpg",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "ec18dd0883c2d753ccf18d67686f6e91608af0652c06547f04613d0a3d0ac4d4",
+    "claim_ledger": [
+      {
+        "claim": "Official statement identifies December 13 K-ETA, December 14 visa portal and HiKorea, and December 19 HiKorea external attacks.",
+        "supporting_excerpt": "지난 12. 13.(일) 전자여행허가(K-ETA), 12. 14.(월) 비자포털, 하이코리아, 12. 19.(토) 하이코리아 홈페이지에 대한 외부 공격",
+        "source_url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Estimated service record counts are 12000, 352000 and 34000; the summed 398000 is provisional, not a proven unique-person count.",
+        "supporting_excerpt": "전자여행허가 신청정보 약 1만 2천 건, 비자포털 사증 신청정보 약 35만 2천 건, 하이코리아 체류정보 약 3만 4천 건 등 약 39만 8천 건",
+        "source_url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Further PIPC investigation will establish exact scale.",
+        "supporting_excerpt": "약 39만 8천건은 현재까지의 분석 결과에 따른 잠정적인 수치로서, 정확한 유출 규모는 개인정보보호위원회 조사 등으로 확정될 예정입니다.",
+        "source_url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Data categories include identity, passport and contact information, plus residency status and expiry; fields vary per individual.",
+        "supporting_excerpt": "성명, 생년월일, 국적, 여권번호, 연락처 등 전자여행허가 및 사증 신청정보와 체류자격·체류만료일 등 체류정보이며 개인마다 유출 정보가 상이합니다.",
+        "source_url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Ministry says it notified likely affected people individually and posted notices for unreachable contacts.",
+        "supporting_excerpt": "개인정보가 유출된 것으로 추정되는 대상자에게 유출 항목과 피해 예방 방법 등을 개별 통지하였고, 연락처 등이 확인되지 않는 대상자를 위해 관련 내용을 홈페이지에도 공지하였습니다.",
+        "source_url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Lookup services suspended, vulnerabilities being improved, and ministry cooperating with PIPC and police.",
+        "supporting_excerpt": "추가 피해를 방지하기 위해 조회 서비스를 중단하고 보안 취약점을 개선하고 있습니다. 또한 개인정보보호위원회 조사 및 경찰 수사에 적극 협조하고 있습니다.",
+        "source_url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Reuters corroborates the ministry announcement rather than independently validating compromise.",
+        "supporting_excerpt": "An analysis of abnormal access logs showed that about 352,000 visa application records on the Korea Visa Portal, 34,000 residency records on HiKorea, and 12,000 Korea Electronic Travel Authorization (K-ETA) applications were likely compromised, the ministry said in a statement.",
+        "source_url": "https://www.yahoo.com/news/world/articles/south-korea-says-398-000-095918356.html",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Earlier 12000 K-ETA figure has not expanded; the total expansion includes other systems.",
+        "supporting_excerpt": "The overall estimate is now more than 33 times higher than the initial figure released on December 14, although the estimated number of compromised K-ETA application records remains unchanged.",
+        "source_url": "https://visasnews.com/en/south-korea-nearly-400000-visa-k-eta-and-residency-records-compromised-in-cyberattacks",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "No specific affected nationalities or application-date range established.",
+        "supporting_excerpt": "Authorities have yet to disclose which nationalities were affected or when the compromised applications were originally submitted.",
+        "source_url": "https://visasnews.com/en/south-korea-nearly-400000-visa-k-eta-and-residency-records-compromised-in-cyberattacks",
+        "attribution": "uncertain"
+      },
+      {
+        "claim": "No blanket visa invalidation, reapplication or mandatory passport replacement asserted; users should consult individualized official instructions.",
+        "supporting_excerpt": "The statement does not indicate that previously issued visas or K-ETA approvals have been invalidated, nor does it instruct travelers to submit new applications.",
+        "source_url": "https://visasnews.com/en/south-korea-nearly-400000-visa-k-eta-and-residency-records-compromised-in-cyberattacks",
+        "attribution": "uncertain"
+      },
+      {
+        "claim": "Phishing precautions are risk analysis, not confirmation of observed misuse; data minimization and measurable accountability are editorial recommendations.",
+        "supporting_excerpt": "Travelers who have previously submitted applications to South Korean authorities should nevertheless remain vigilant against potential phishing attempts, particularly messages requesting additional personal documents or payments.",
+        "source_url": "https://visasnews.com/en/south-korea-nearly-400000-visa-k-eta-and-residency-records-compromised-in-cyberattacks",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Archival Incheon image, unchanged, attribution and license checked on source record.",
+        "supporting_excerpt": "Kmonsoor; Taken on 13 June 2013; Creative Commons Attribution-ShareAlike 3.0 Unported",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Interior.jpg",
+        "attribution": "source-statement"
+      }
+    ]
+  }
+}
