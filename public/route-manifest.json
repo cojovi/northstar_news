@@ -188,11 +188,11 @@
     "url": "https://thenorthstarledger.com/topics/institutional-decisions",
     "indexable": true
   },
-  "/tech/korea-immigration-breach-compulsory-data-accountability": {
+  "/business/copper-tariff-who-pays-before-us-refining-catches-up": {
     "type": "article",
-    "title": "Korea Required Their Data. Who Answers When It Leaks?",
-    "description": "An estimated 398,000 immigration records put a harder question behind the breach: what does a government owe people who cannot opt out of its databases?",
-    "url": "https://thenorthstarledger.com/tech/korea-immigration-breach-compulsory-data-accountability",
+    "title": "The Copper Tariff Is Live. Who Pays Before U.S. Refining Catches Up?",
+    "description": "A 15% duty targets refined copper imports, but the cost will travel through a supply chain that cannot add American capacity overnight.",
+    "url": "https://thenorthstarledger.com/business/copper-tariff-who-pays-before-us-refining-catches-up",
     "indexable": true
   },
   "/author/northstar-desk": {
@@ -200,6 +200,41 @@
     "title": "The Northstar Ledger Desk",
     "description": "Publication desk attribution for content produced with automated research, drafting and publishing assistance. This is an organizational credit, not a named human reviewer.",
     "url": "https://thenorthstarledger.com/author/northstar-desk",
+    "indexable": true
+  },
+  "/tag/copper": {
+    "type": "tag",
+    "title": "copper archive",
+    "description": "Articles tagged copper. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/copper",
+    "indexable": false
+  },
+  "/tag/tariffs": {
+    "type": "tag",
+    "title": "Tariffs archive",
+    "description": "Articles tagged Tariffs. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/tariffs",
+    "indexable": false
+  },
+  "/tag/manufacturing": {
+    "type": "tag",
+    "title": "manufacturing archive",
+    "description": "Articles tagged manufacturing. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/manufacturing",
+    "indexable": false
+  },
+  "/tag/supply%20chains": {
+    "type": "tag",
+    "title": "supply chains archive",
+    "description": "Articles tagged supply chains. Historical records may have source review pending.",
+    "url": "https://thenorthstarledger.com/tag/supply%20chains",
+    "indexable": false
+  },
+  "/tech/korea-immigration-breach-compulsory-data-accountability": {
+    "type": "article",
+    "title": "Korea Required Their Data. Who Answers When It Leaks?",
+    "description": "An estimated 398,000 immigration records put a harder question behind the breach: what does a government owe people who cannot opt out of its databases?",
+    "url": "https://thenorthstarledger.com/tech/korea-immigration-breach-compulsory-data-accountability",
     "indexable": true
   },
   "/tag/south%20korea": {
@@ -431,13 +466,6 @@
     "title": "trade policy archive",
     "description": "Articles tagged trade policy. Historical records may have source review pending.",
     "url": "https://thenorthstarledger.com/tag/trade%20policy",
-    "indexable": false
-  },
-  "/tag/tariffs": {
-    "type": "tag",
-    "title": "Tariffs archive",
-    "description": "Articles tagged Tariffs. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/tariffs",
     "indexable": false
   },
   "/tag/american%20exports": {
@@ -4176,13 +4204,6 @@
     "title": "Withdrawn: Manufacturing Sector Reports Strongest Growth in Five Years",
     "description": "Withdrawal record dated October 28, 2026: a development/mock template was presented as a news account.",
     "url": "https://thenorthstarledger.com/business/manufacturing-sector-reports-strongest-growth-in-five-years",
-    "indexable": false
-  },
-  "/tag/manufacturing": {
-    "type": "tag",
-    "title": "manufacturing archive",
-    "description": "Articles tagged manufacturing. Historical records may have source review pending.",
-    "url": "https://thenorthstarledger.com/tag/manufacturing",
     "indexable": false
   },
   "/health/rural-healthcare-access-improved-through-mobile-clinic-networks": {

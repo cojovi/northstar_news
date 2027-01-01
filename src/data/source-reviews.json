@@ -743,5 +743,23 @@
     "path": "/tech/korea-immigration-breach-compulsory-data-accountability",
     "title": "Korea Required Their Data. Who Answers When It Leaks?",
     "action": "Published attributed analysis under the registered Organization desk byline. No human review or independent forensic verification claimed. Unchanged licensed archival airport photograph is credited as contextual."
+  },
+  {
+    "slug": "copper-tariff-who-pays-before-us-refining-catches-up",
+    "path": "/business/copper-tariff-who-pays-before-us-refining-catches-up",
+    "title": "The Copper Tariff Is Live. Who Pays Before U.S. Refining Catches Up?",
+    "reviewed_at": "2027-01-01T21:01:55.853600+00:00",
+    "status": "partial",
+    "completed_full_factcheck": false,
+    "summary": "AI-assisted documentary review of the December 30, 2026 White House copper proclamation, Reuters via WTVB and the December 31 Shanghai Metals Market report. Checked stated rates, entry timing, administration rationale, monitoring and negotiations. Distinguished attributed market observations and economic analysis from measured household price effects.",
+    "limits": "Partial AI-assisted source review as of 2027-01-01T21:01:55.853600+00:00, not human review, a full fact-check or original reporting. Annex tariff classifications, shipment-specific treatment and implementation guidance were not independently verified. Administration production and import assessments are attributed, not independently audited. No company-specific pass-through, quantified inflation effect, refinery completion forecast or exact intraday gain established. Cost-sharing scenarios and policy tests are analysis, not observed outcomes. Licensed July 2001 hero is contextual, not current U.S. production evidence.",
+    "sources": [
+      "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+      "https://wtvbam.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1",
+      "https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-tariff-shock-sends-copper-prices-soaring-year-end-lme-and-shfe-copper-closes-remain-uncertain",
+      "https://commons.wikimedia.org/wiki/File:Bundles_of_cathode_copper.png",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "action": "Published new analysis with linked primary and attributed reporting, explicit scope limits and archival image attribution; no original interviews or human review asserted."
   }
 ]

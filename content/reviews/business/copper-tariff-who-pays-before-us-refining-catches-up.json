@@ -1,0 +1,122 @@
+{
+  "affiliated": false,
+  "notice": "",
+  "editorial_notices": false,
+  "evidence": {
+    "status": "partial",
+    "completed_full_factcheck": false,
+    "reviewed_at": "2027-01-01T21:01:55.853600+00:00",
+    "summary": "AI-assisted documentary review of the December 30, 2026 White House copper proclamation, Reuters via WTVB and the December 31 Shanghai Metals Market report. Checked stated rates, entry timing, administration rationale, monitoring and negotiations. Distinguished attributed market observations and economic analysis from measured household price effects.",
+    "limits": "Partial AI-assisted source review as of 2027-01-01T21:01:55.853600+00:00, not human review, a full fact-check or original reporting. Annex tariff classifications, shipment-specific treatment and implementation guidance were not independently verified. Administration production and import assessments are attributed, not independently audited. No company-specific pass-through, quantified inflation effect, refinery completion forecast or exact intraday gain established. Cost-sharing scenarios and policy tests are analysis, not observed outcomes. Licensed July 2001 hero is contextual, not current U.S. production evidence.",
+    "record_url": "https://thenorthstarledger.com/source-reviews#copper-tariff-who-pays-before-us-refining-catches-up",
+    "sources": [
+      "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+      "https://wtvbam.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1",
+      "https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-tariff-shock-sends-copper-prices-soaring-year-end-lme-and-shfe-copper-closes-remain-uncertain",
+      "https://commons.wikimedia.org/wiki/File:Bundles_of_cathode_copper.png",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  },
+  "publication": {
+    "status": "ready",
+    "source_sha256": "696ca426b487edd69e63b0a5a40beae0256642d937c83bbb4251012b1c0f172c",
+    "claim_ledger": [
+      {
+        "claim": "Proclamation signed December 30, 2026.",
+        "supporting_excerpt": "I have hereunto set my hand this thirtieth day of December, in the year of our Lord two thousand twenty-six",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "15% applies from 12:01 a.m. Eastern Jan 1 2027 to covered entries/warehouse withdrawals; scheduled 30% Jan 1 2028.",
+        "supporting_excerpt": "This tariff shall be effective with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 1, 2027",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "30% step-up is current schedule, not guaranteed permanence.",
+        "supporting_excerpt": "all imports of refined copper products, as set forth in the Annex to this proclamation, shall be subject to a 30 percent tariff with respect to goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. eastern time on January 1, 2028.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Product scope rests with annex; no shipment-specific determination asserted.",
+        "supporting_excerpt": "all imports of refined copper products, as set forth in the Annex to this proclamation, shall be subject to a 15 percent tariff.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Duty is additional unless specified otherwise.",
+        "supporting_excerpt": "This tariff is in addition to any other duties, fees, exactions, and charges applicable to such imported refined copper products, unless stated otherwise below.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Administration attributes refinery shortfall and rising imports to secretary.",
+        "supporting_excerpt": "the Secretary has informed me that United States copper refinery production needs to increase more quickly to meet United States demand and reduce reliance on imports, which have risen in the past year.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Administration credits existing tariff regime; not independently established here.",
+        "supporting_excerpt": "In the Secretary\u2019s opinion, domestic copper production and the related domestic copper industry would not be as strong as they are if not for the copper tariff regime imposed under section 232",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Section 232 rationale is national security.",
+        "supporting_excerpt": "I found, under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), that copper is being imported into the United States in such quantities or under such circumstances as to threaten to impair the national security",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Negotiations contemplated.",
+        "supporting_excerpt": "I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Monitoring and further adjustment allowed.",
+        "supporting_excerpt": "The Secretary shall continue to monitor imports of copper articles and its derivative articles.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Reuters reports sharp market gains, not retail inflation.",
+        "supporting_excerpt": "Copper prices surged on the news with the most-traded copper contract on the Shanghai Futures Exchange rising nearly 9%.",
+        "source_url": "https://wtvbam.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Specialist coverage reports repricing across venues; no precise gain repeated.",
+        "supporting_excerpt": "COPPER PRICES jumped on the news.",
+        "source_url": "https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-tariff-shock-sends-copper-prices-soaring-year-end-lme-and-shfe-copper-closes-remain-uncertain",
+        "attribution": "source-statement"
+      },
+      {
+        "claim": "Price spread and shipping incentives are attributed market analysis.",
+        "supporting_excerpt": "whether the widening New York-London price spread in 2027 can cover tariffs, freight, and capital costs, which will determine traders' actual willingness to ship to the US",
+        "source_url": "https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-tariff-shock-sends-copper-prices-soaring-year-end-lme-and-shfe-copper-closes-remain-uncertain",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Cost incidence differs from tariff rate: importer collection is not proof of ultimate burden; $100 times15%=$15 is an illustrative duty calculation, not a retail forecast.",
+        "supporting_excerpt": "shall be subject to a 15 percent tariff",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Capacity timing, investment durability, downstream exposure, contracts, inventories, substitution limits and three policy tests are conditional economic reasoning rather than independently measured outcomes.",
+        "supporting_excerpt": "United States copper refinery production needs to increase more quickly to meet United States demand and reduce reliance on imports",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states",
+        "attribution": "analysis"
+      },
+      {
+        "claim": "Archival contextual photo provenance and license; unchanged.",
+        "supporting_excerpt": "Photograph of bundles of crimped cathode copper ready for transport. | July 2001 | ChrisFountain | Creative Commons Attribution-ShareAlike 3.0 Unported",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bundles_of_cathode_copper.png",
+        "attribution": "source-statement"
+      }
+    ]
+  }
+}
